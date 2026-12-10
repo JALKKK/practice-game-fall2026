@@ -1,0 +1,2128 @@
+{
+  "整理日期": "2026-12-09",
+  "移动清单": [
+    [
+      "docs",
+      "01_文档/游戏设计"
+    ],
+    [
+      "大实践_六章总结与整体流程图.md",
+      "01_文档/游戏设计/大实践_六章总结与整体流程图.md"
+    ],
+    [
+      "output/pdf",
+      "01_文档/PDF"
+    ],
+    [
+      "output/合并整理",
+      "01_文档/剧本/合并整理"
+    ],
+    [
+      "显化_章节论述_图文版.docx",
+      "01_文档/其他文档/显化_章节论述_图文版.docx"
+    ],
+    [
+      "显化_章节论述_编号修正版.md",
+      "01_文档/其他文档/显化_章节论述_编号修正版.md"
+    ],
+    [
+      "显化_章节论述_编号修正版_排版前备份.md",
+      "01_文档/其他文档/显化_章节论述_编号修正版_排版前备份.md"
+    ],
+    [
+      "Credit_Card_Payment_Authorization_Statement.docx",
+      "01_文档/其他文档/Credit_Card_Payment_Authorization_Statement.docx"
+    ],
+    [
+      "vn-greybox",
+      "02_游戏工程/vn-greybox"
+    ],
+    [
+      "hearing-demo",
+      "02_游戏工程/hearing-demo"
+    ],
+    [
+      "story_flow_editor.html",
+      "02_游戏工程/流程工具/story_flow_editor.html"
+    ],
+    [
+      "story-editor",
+      "02_游戏工程/流程工具/story-editor"
+    ],
+    [
+      "simple-flow",
+      "02_游戏工程/流程工具/simple-flow"
+    ],
+    [
+      ".vn-greybox-sites.iS3NUw",
+      "02_游戏工程/历史备份/vn-greybox-sites"
+    ],
+    [
+      "vn-greybox.zip",
+      "02_游戏工程/历史备份/vn-greybox.zip"
+    ],
+    [
+      "vn-greybox-完整代码.txt",
+      "02_游戏工程/历史备份/vn-greybox-完整代码.txt"
+    ],
+    [
+      "素材盘点/素材与灰盒需求对照.md",
+      "01_文档/素材说明/素材与灰盒需求对照.md"
+    ],
+    [
+      "素材盘点",
+      "03_美术素材"
+    ],
+    [
+      "tmp/pdfs",
+      "99_归档/PDF生成与校对"
+    ],
+    [
+      "output/第3章_重新设计_视觉小说剧本V0.5.md",
+      "01_文档/剧本/单章/第3章_重新设计_视觉小说剧本V0.5.md"
+    ],
+    [
+      "output/第3章_重新设计_视觉小说剧本V0.6.md",
+      "01_文档/剧本/单章/第3章_重新设计_视觉小说剧本V0.6.md"
+    ],
+    [
+      "output/第3章_重新设计_视觉小说剧本V0.7.md",
+      "01_文档/剧本/单章/第3章_重新设计_视觉小说剧本V0.7.md"
+    ],
+    [
+      "output/第4章_公共利益_视觉小说剧本V0.1.md",
+      "01_文档/剧本/单章/第4章_公共利益_视觉小说剧本V0.1.md"
+    ],
+    [
+      "output/第5章_沙漠中的机器_视觉小说剧本V0.1.md",
+      "01_文档/剧本/单章/第5章_沙漠中的机器_视觉小说剧本V0.1.md"
+    ]
+  ],
+  "文件核对": [
+    {
+      "原位置": "vn-greybox.zip",
+      "新位置": "02_游戏工程/历史备份/vn-greybox.zip",
+      "整理前SHA256": "612628b0ce98f5494cb61bb2cf48129c2470f8b519a4cbbdda350027b4e2567a"
+    },
+    {
+      "原位置": "大实践_六章总结与整体流程图.md",
+      "新位置": "01_文档/游戏设计/大实践_六章总结与整体流程图.md",
+      "整理前SHA256": "354649e527ccdb8ca2499f090286a2c4c384fe25259758fff406a769fc07ffc5"
+    },
+    {
+      "原位置": "显化_章节论述_编号修正版_排版前备份.md",
+      "新位置": "01_文档/其他文档/显化_章节论述_编号修正版_排版前备份.md",
+      "整理前SHA256": "ab9f64c054d3919467e776109087dff9c4a2aa70662273d5d0da347c7d92fef1"
+    },
+    {
+      "原位置": "显化_章节论述_图文版.docx",
+      "新位置": "01_文档/其他文档/显化_章节论述_图文版.docx",
+      "整理前SHA256": "438f0f46792ed605b98c59fe7c824e1f31bc46dae1b3c18bda6adeb1d5689c8b"
+    },
+    {
+      "原位置": "story_flow_editor.html",
+      "新位置": "02_游戏工程/流程工具/story_flow_editor.html",
+      "整理前SHA256": "80551bce83885f8a373e9ae848ac8224e0a72e63344f1479e204083f47964424"
+    },
+    {
+      "原位置": "Credit_Card_Payment_Authorization_Statement.docx",
+      "新位置": "01_文档/其他文档/Credit_Card_Payment_Authorization_Statement.docx",
+      "整理前SHA256": "abb60b410ac40cc4a8bfaa19a50eeae651745f8c6ee5510d65c650f14c4aead7"
+    },
+    {
+      "原位置": "显化_章节论述_编号修正版.md",
+      "新位置": "01_文档/其他文档/显化_章节论述_编号修正版.md",
+      "整理前SHA256": "e39c5e5e392be379269504234316f2c4111f4c943a81481e499965550bcfdb8b"
+    },
+    {
+      "原位置": "vn-greybox-完整代码.txt",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-完整代码.txt",
+      "整理前SHA256": "e8bfc1f6be59bd9b62d74fe6145659394523c80c8a01c01cf5c11a92f3271d20"
+    },
+    {
+      "原位置": "hearing-demo/dist/index.html",
+      "新位置": "02_游戏工程/hearing-demo/dist/index.html",
+      "整理前SHA256": "8371b694dc56879333f6a81e77dc5ced36d25fb465f06b112924f6a8a2b2f033"
+    },
+    {
+      "原位置": "hearing-demo/dist/data.js",
+      "新位置": "02_游戏工程/hearing-demo/dist/data.js",
+      "整理前SHA256": "23a1ee4101baca579f9e162607c4de31a62443b81f309e8b7affe6e4cf9bda29"
+    },
+    {
+      "原位置": "hearing-demo/dist/style.css",
+      "新位置": "02_游戏工程/hearing-demo/dist/style.css",
+      "整理前SHA256": "e9c4bb951924f9163acf89a46947a8eb1b04d44287d954cfd079453a5e0e7a37"
+    },
+    {
+      "原位置": "hearing-demo/dist/app.js",
+      "新位置": "02_游戏工程/hearing-demo/dist/app.js",
+      "整理前SHA256": "9174315a7358df101ce93c82385e66f6d295643d300e2f47c3274530a17f5452"
+    },
+    {
+      "原位置": "hearing-demo/.openai/hosting.json",
+      "新位置": "02_游戏工程/hearing-demo/.openai/hosting.json",
+      "整理前SHA256": "8e040096f747762a1d0a2cb34be22083f2f8691ca960664dcf03085f4502d5a8"
+    },
+    {
+      "原位置": "vn-greybox/index.html",
+      "新位置": "02_游戏工程/vn-greybox/index.html",
+      "整理前SHA256": "6fa467f8e03e3a1599dc6fae6a9d246fdd46bfa11ec69baa6b5631098ad43be4"
+    },
+    {
+      "原位置": "vn-greybox/项目结构与视觉设计清单.md",
+      "新位置": "02_游戏工程/vn-greybox/项目结构与视觉设计清单.md",
+      "整理前SHA256": "af8cf16c1648c98fcf8dcd6ff09e76e85b55cafc50430c78a1a51d9f1928c9d6"
+    },
+    {
+      "原位置": "vn-greybox/VALIDATION.txt",
+      "新位置": "02_游戏工程/vn-greybox/VALIDATION.txt",
+      "整理前SHA256": "ea3cf159fe4c920e53be6dc30cfcf401e9ce401116c4457b391427aca12704fa"
+    },
+    {
+      "原位置": "vn-greybox/.gitignore",
+      "新位置": "02_游戏工程/vn-greybox/.gitignore",
+      "整理前SHA256": "3a3bcf768c25d0483b1e4b81f5a2879def4f8160c994929ae3a997511dbd84ae"
+    },
+    {
+      "原位置": "vn-greybox/package-lock.json",
+      "新位置": "02_游戏工程/vn-greybox/package-lock.json",
+      "整理前SHA256": "c8964825ec93d3ae0731ee6f77f4fe388c34ca92c2f796daf5d9aeb09f5a1f22"
+    },
+    {
+      "原位置": "vn-greybox/package.json",
+      "新位置": "02_游戏工程/vn-greybox/package.json",
+      "整理前SHA256": "f6342de72ac3d24b1d85819e381a8f2d7134a76645ce501d84290520d93fe7a4"
+    },
+    {
+      "原位置": "vn-greybox/tsconfig.json",
+      "新位置": "02_游戏工程/vn-greybox/tsconfig.json",
+      "整理前SHA256": "dba5a906283e7da3fb14bc435cc4bd7d3d6e99382cd135ec2a621c42066043ad"
+    },
+    {
+      "原位置": "vn-greybox/README.txt",
+      "新位置": "02_游戏工程/vn-greybox/README.txt",
+      "整理前SHA256": "1859520f0e52dec2047f363c1354099f2b7a4f98aeac3403fc153c11e7e7f8db"
+    },
+    {
+      "原位置": "vn-greybox/vite.config.ts",
+      "新位置": "02_游戏工程/vn-greybox/vite.config.ts",
+      "整理前SHA256": "48edbc7f1e8110eafe5bf758a71f4f1043d419a7389b0df4d67669f293c74aba"
+    },
+    {
+      "原位置": "vn-greybox/dist/index.html",
+      "新位置": "02_游戏工程/vn-greybox/dist/index.html",
+      "整理前SHA256": "df0151a0b17cc2093dce643f9db997feba7a8c38b9a8fb182d60d0cd50509ba4"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/taxi-BBt7Al2W.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/taxi-BBt7Al2W.webp",
+      "整理前SHA256": "2ca7713dd2c9e077bddf2d8a1c6b5e2453d346abbb5a5b610c99b07e43746535"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/departure-B2zydLZG.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/departure-B2zydLZG.webp",
+      "整理前SHA256": "6662dbb03ae74054961b2d30a6d880edfcc8615b4e6788f5bb84d07a7bcf26b7"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/SUPPORTER-C2pESDpF.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/SUPPORTER-C2pESDpF.webp",
+      "整理前SHA256": "9b623400904972f6b8b500640ae54d479dd6405da6c5a0c5c543d0397c01dd25"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/community-crowd-DmJJgs-N.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/community-crowd-DmJJgs-N.webp",
+      "整理前SHA256": "5b7c5ce9112be92249a8c36485e9898c6b50677187e4900af2f7ef65752c67a9"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/COUNTY-xCoJTSrV.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/COUNTY-xCoJTSrV.webp",
+      "整理前SHA256": "4b0e9f5d13b9e44245570537bd531a3692dc9d94e6025ecc409967750babc81c"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/D-C_Y4Ka8Y.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/D-C_Y4Ka8Y.webp",
+      "整理前SHA256": "ac8ed27e29dbdb71bc8bd497e9d33f2db0d4ac7e6c1f077ecdafb2549cd772b5"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/A-nyt1M6q2.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/A-nyt1M6q2.webp",
+      "整理前SHA256": "58f6c2e2ba0534c286c55b7632157d5621e1f953c8352a25148b8711620caaa0"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/WATER-DJrzwVoM.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/WATER-DJrzwVoM.webp",
+      "整理前SHA256": "adcb8c7fc0bdbb361648d576010ac6ee79ccea070f4169bc89f087be82371995"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/LIAISON-BkymPTTk.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/LIAISON-BkymPTTk.webp",
+      "整理前SHA256": "80eec0899fa6b757657fa612403baabb529abcc3a0503de1152ec5104e429d62"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/hotel-Ctv5wbrG.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/hotel-Ctv5wbrG.webp",
+      "整理前SHA256": "921c24ea19b62069def12546983809964ff2853e37e5a055a29d4536fbff28f2"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/water-office-D3ndAF8I.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/water-office-D3ndAF8I.webp",
+      "整理前SHA256": "be2dc301154ba26a8bc75635c0c5b3bb569ad548efa009ff9d4d71f7b1409b7b"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/Q01-C01sgnTd.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/Q01-C01sgnTd.webp",
+      "整理前SHA256": "97c32b41c9f79ae15b17a5cb99768ae89c8b2e35e399d08fdc6d0019540611ea"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/Q03-sYZIj1iQ.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/Q03-sYZIj1iQ.webp",
+      "整理前SHA256": "cda486d0cc5babc98e6c9fa0d275f98d928367d7251d263ade11a3966e85b1a9"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/water-map-BuecCA2Z.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/water-map-BuecCA2Z.webp",
+      "整理前SHA256": "66073b6f5725bf51182f2bc9f4669c27ea1ffb332a214b81c0e6e70fa1eac64b"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/Q05-w463HFUv.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/Q05-w463HFUv.webp",
+      "整理前SHA256": "d4681c07cbf78583268861eaf845c84cdef389d28276e960fe4df57835830b0e"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/ENGINEER-D-R6nStH.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/ENGINEER-D-R6nStH.webp",
+      "整理前SHA256": "0803fab82f0bd3a35c5e385ac4363713c7347c71710aafaba6cb004049d4eecc"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/county-room--E3QTfUX.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/county-room--E3QTfUX.webp",
+      "整理前SHA256": "3de3b296fbcb7cb8b22436527bb1870c3b25693d26155a79f2ab122447269f20"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/Q04-CQ6aE9Bm.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/Q04-CQ6aE9Bm.webp",
+      "整理前SHA256": "5269d9f2cda6abe5d5a1a0b01288ec3927404d141edd772cf4422e3370ebf413"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/index-C3pRLf7S.css",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/index-C3pRLf7S.css",
+      "整理前SHA256": "3d5f02cc39aa90be99771bd9d2e151a8f23ed2ffbf992122e45bd1c5cb0b1206"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/community-talk-CuXbKK_v.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/community-talk-CuXbKK_v.webp",
+      "整理前SHA256": "ba44e83070779bf372d7bb25d654f699489bc282ed621e26a006d03557d22e66"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/community-haM7cYvs.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/community-haM7cYvs.webp",
+      "整理前SHA256": "dead1010208a48196ab7cc13f374958edf355d875c417bfc43eaf38831ad41af"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/Q02-CuyC-PHK.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/Q02-CuyC-PHK.webp",
+      "整理前SHA256": "079417e2a303210b0255733ab015f634d7569496a5205e43d7e57d59dc336bbf"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/ENV-Bm1K8T7a.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/ENV-Bm1K8T7a.webp",
+      "整理前SHA256": "981de86248fa0603d996f0467ea1ca18135f40db0577a4b2234f51585786d928"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/field-LdAWJ4UY.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/field-LdAWJ4UY.webp",
+      "整理前SHA256": "f11d3301fffa18da39ab007c5668970dce4d9def2c922c1d90cce7b63388258d"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/B-C-PS5PqH.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/B-C-PS5PqH.webp",
+      "整理前SHA256": "a0bf8fdd3819fa0ef24d3a23004e081abf4fab81b238c3d60886a43942deddec"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/cabin-B3YXO9Ao.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/cabin-B3YXO9Ao.webp",
+      "整理前SHA256": "5e3f7a0a37d652c3780fd323672b41dd75dd1e8642baeccbdcb8a0b2f8862cce"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/index-DrbiImse.js",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/index-DrbiImse.js",
+      "整理前SHA256": "91f54d3b9a3988bf62a9db89204864f00b56275a7391b6432c912def061d03f3"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/REPORTER-CDz6xzgI.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/REPORTER-CDz6xzgI.webp",
+      "整理前SHA256": "9931298a05975e3170da353180e7d270ce45cc580cf36d3eba9fb218b7df7fd0"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/RESIDENT-CxlGJFJR.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/RESIDENT-CxlGJFJR.webp",
+      "整理前SHA256": "4db40bcdbcf7b45cd79bc150f6ca9c09621c6356b9501e99233309f8c435b452"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/Q06-C-wzbXQs.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/Q06-C-wzbXQs.webp",
+      "整理前SHA256": "9be11c05c18118ca8bbf072561bd6fa3f5bcdfea7f85d1d5a6cf9bdba5bc92e5"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/HQ-B-udWQpn.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/HQ-B-udWQpn.webp",
+      "整理前SHA256": "4a1b9a7a27a2fa8ade83b192f9ee86bb45f4b5398c4ebfdb0d283d95ab406745"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/C-7t8RNCjd.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/C-7t8RNCjd.webp",
+      "整理前SHA256": "e15f76509db4872ff7b46174fd39ad8b07da06d750a4f4f4c3481c56bbcbd55b"
+    },
+    {
+      "原位置": "vn-greybox/dist/assets/hearing-hall-DSPBRGrW.webp",
+      "新位置": "02_游戏工程/vn-greybox/dist/assets/hearing-hall-DSPBRGrW.webp",
+      "整理前SHA256": "74f1316dad6012b694deb64c8f3b876cc4cd65ba34295c147d64c27bdb1914cc"
+    },
+    {
+      "原位置": "vn-greybox/source/chapter3-original.md",
+      "新位置": "02_游戏工程/vn-greybox/source/chapter3-original.md",
+      "整理前SHA256": "d96cbbdd1b5b780a1ccbd23760a0e6bcf6c44e0f48922a05e451edcc34418fc4"
+    },
+    {
+      "原位置": "vn-greybox/source/chapter5-original.md",
+      "新位置": "02_游戏工程/vn-greybox/source/chapter5-original.md",
+      "整理前SHA256": "5bd804b806b1874b5a237a14450ba20e9f5c2c00fb9f632b417b54a678d2c79d"
+    },
+    {
+      "原位置": "vn-greybox/source/chapter2-original.md",
+      "新位置": "02_游戏工程/vn-greybox/source/chapter2-original.md",
+      "整理前SHA256": "29e19c4ea67bf6c8089688d949bdd6227d78142b6fb8addfce7df60dd794739c"
+    },
+    {
+      "原位置": "vn-greybox/source/chapter1-original.md",
+      "新位置": "02_游戏工程/vn-greybox/source/chapter1-original.md",
+      "整理前SHA256": "8eff9a74d818d062b89b025f8f1a0a24ba2fa770e3450da91befd59343dda4b4"
+    },
+    {
+      "原位置": "vn-greybox/source/chapter4-original.md",
+      "新位置": "02_游戏工程/vn-greybox/source/chapter4-original.md",
+      "整理前SHA256": "f3a920a12c942d97749c9e326be5c0e8d9ca3a3d47cbf647bebf6c4701a6e19b"
+    },
+    {
+      "原位置": "vn-greybox/source/prePrologue-original.txt",
+      "新位置": "02_游戏工程/vn-greybox/source/prePrologue-original.txt",
+      "整理前SHA256": "75a27b3f0c7b37d84c9e2b2e03f5123ff30f5660cd4a1f906de4b07380b70d10"
+    },
+    {
+      "原位置": "vn-greybox/tests/prePrologue.test.ts",
+      "新位置": "02_游戏工程/vn-greybox/tests/prePrologue.test.ts",
+      "整理前SHA256": "037b0804a5f668f9f5459f8113c132a5f0959f506c4fe5bc4149fdb5bcd36cd5"
+    },
+    {
+      "原位置": "vn-greybox/tests/engine.test.ts",
+      "新位置": "02_游戏工程/vn-greybox/tests/engine.test.ts",
+      "整理前SHA256": "92542b8ade84b2740eea859efa303240bafa327a6a384a3f60a2606d44e466bc"
+    },
+    {
+      "原位置": "vn-greybox/tests/hearing.test.ts",
+      "新位置": "02_游戏工程/vn-greybox/tests/hearing.test.ts",
+      "整理前SHA256": "e31107149c67d96657c5924ecdb18be235c7f2776dffbfdbee15c5139887d079"
+    },
+    {
+      "原位置": "vn-greybox/tests/chapters.test.ts",
+      "新位置": "02_游戏工程/vn-greybox/tests/chapters.test.ts",
+      "整理前SHA256": "f87d205f8c657a02ffe5035ace6f5c06d08beb510a06807159f30552ce02930b"
+    },
+    {
+      "原位置": "vn-greybox/.openai/hosting.json",
+      "新位置": "02_游戏工程/vn-greybox/.openai/hosting.json",
+      "整理前SHA256": "ae5b2fd420399c90dd7c579e89d7b5b1b42aa269e8790540173bdeffd58a2280"
+    },
+    {
+      "原位置": "vn-greybox/src/App.tsx",
+      "新位置": "02_游戏工程/vn-greybox/src/App.tsx",
+      "整理前SHA256": "1a7ee215fc1caa41c521b5c817b1b37001f7914ab20ef1ab33860425b59728ab"
+    },
+    {
+      "原位置": "vn-greybox/src/main.tsx",
+      "新位置": "02_游戏工程/vn-greybox/src/main.tsx",
+      "整理前SHA256": "9174af2d556bbddfb05d7820f0086cebcddcd9dd7854ac4c4b6c474098edfa47"
+    },
+    {
+      "原位置": "vn-greybox/src/App.css",
+      "新位置": "02_游戏工程/vn-greybox/src/App.css",
+      "整理前SHA256": "952a4ee219677d76fe9d422cc7b109f80d18c05b5e1ac2c37d1ecf24467139e8"
+    },
+    {
+      "原位置": "vn-greybox/src/index.css",
+      "新位置": "02_游戏工程/vn-greybox/src/index.css",
+      "整理前SHA256": "8146bee0c004f38b0af4cce89338564585dde10872c1f1c38940e47234743fba"
+    },
+    {
+      "原位置": "vn-greybox/src/types/game.ts",
+      "新位置": "02_游戏工程/vn-greybox/src/types/game.ts",
+      "整理前SHA256": "d3d79614ab2b0c50e68a6714a009161732a32c243fd7815cbe98048894106c9f"
+    },
+    {
+      "原位置": "vn-greybox/src/components/HearingCard.tsx",
+      "新位置": "02_游戏工程/vn-greybox/src/components/HearingCard.tsx",
+      "整理前SHA256": "d1512dc4f404e6ea4586fc58f504b7173f4bb6fe235c38a5d77cd22c1224360b"
+    },
+    {
+      "原位置": "vn-greybox/src/components/MapInvestigator.tsx",
+      "新位置": "02_游戏工程/vn-greybox/src/components/MapInvestigator.tsx",
+      "整理前SHA256": "69f3416455a48f8cd10a91953493d19ec21f41de965db5b2d8570b208c503bd6"
+    },
+    {
+      "原位置": "vn-greybox/src/components/DocumentModal.tsx",
+      "新位置": "02_游戏工程/vn-greybox/src/components/DocumentModal.tsx",
+      "整理前SHA256": "19cbb0afd5885d9d9bde6d6faccf03a45eb7f41df9edd79108e0a28fb448ef58"
+    },
+    {
+      "原位置": "vn-greybox/src/components/EndingScreen.tsx",
+      "新位置": "02_游戏工程/vn-greybox/src/components/EndingScreen.tsx",
+      "整理前SHA256": "7e60d3aa65309bb50a6c125d15b178dbd9c17d06315e5beef7f17e70cc114172"
+    },
+    {
+      "原位置": "vn-greybox/src/components/EndSummary.tsx",
+      "新位置": "02_游戏工程/vn-greybox/src/components/EndSummary.tsx",
+      "整理前SHA256": "34f744fd7b5d36f3450b2a2906dac1b68097b0e165654f8cc4194fa191277d6b"
+    },
+    {
+      "原位置": "vn-greybox/src/components/ScoreBoard.tsx",
+      "新位置": "02_游戏工程/vn-greybox/src/components/ScoreBoard.tsx",
+      "整理前SHA256": "d0a9efe68e6fdcaec5694af9bb989e27d787701b5f4dfe188f213cf33a49ba75"
+    },
+    {
+      "原位置": "vn-greybox/src/components/DialogueBox.tsx",
+      "新位置": "02_游戏工程/vn-greybox/src/components/DialogueBox.tsx",
+      "整理前SHA256": "0e4e125422a92af95ce107a43eb5801257311a2950037c46d3404593ffc9305b"
+    },
+    {
+      "原位置": "vn-greybox/src/components/SettlementModal.tsx",
+      "新位置": "02_游戏工程/vn-greybox/src/components/SettlementModal.tsx",
+      "整理前SHA256": "7b021a8eca7ec0c87bbde4529841cc8bd5f472310ebc42ed740eb2600aa24a0b"
+    },
+    {
+      "原位置": "vn-greybox/src/components/CustomSlot.tsx",
+      "新位置": "02_游戏工程/vn-greybox/src/components/CustomSlot.tsx",
+      "整理前SHA256": "e2f8fbf8c17f754ec7aa14f63dd890547ca1ea1204479115798872bff0935cda"
+    },
+    {
+      "原位置": "vn-greybox/src/components/DebugBar.tsx",
+      "新位置": "02_游戏工程/vn-greybox/src/components/DebugBar.tsx",
+      "整理前SHA256": "1188a1a433a93bc03da36d8728dc2fdbcb8e3c2caff565d0ad906648fa87acc8"
+    },
+    {
+      "原位置": "vn-greybox/src/components/ModalFrame.tsx",
+      "新位置": "02_游戏工程/vn-greybox/src/components/ModalFrame.tsx",
+      "整理前SHA256": "120c9340784b242e7656aaa2d76ad251bbc3c6099cb3bc98084a5e48633bac97"
+    },
+    {
+      "原位置": "vn-greybox/src/components/RouteSelector.tsx",
+      "新位置": "02_游戏工程/vn-greybox/src/components/RouteSelector.tsx",
+      "整理前SHA256": "936c65c51b137a1a76479d67f740a19ea1fa5cd4383845456c061128a24afd47"
+    },
+    {
+      "原位置": "vn-greybox/src/components/CastAvatar.tsx",
+      "新位置": "02_游戏工程/vn-greybox/src/components/CastAvatar.tsx",
+      "整理前SHA256": "56443cf727ac0074007241353d7b1f9393bd00e222372b0ce82956e33fe569e6"
+    },
+    {
+      "原位置": "vn-greybox/src/components/HubMenu.tsx",
+      "新位置": "02_游戏工程/vn-greybox/src/components/HubMenu.tsx",
+      "整理前SHA256": "3459a243a45d7396b7927fc523ee421ad9ac74baac927a291059c5fbf25f1085"
+    },
+    {
+      "原位置": "vn-greybox/src/components/PipeConnector.tsx",
+      "新位置": "02_游戏工程/vn-greybox/src/components/PipeConnector.tsx",
+      "整理前SHA256": "de25ae888437b17245f559b8105ca1c1d9052abe5b943a102db6f8deaaad9470"
+    },
+    {
+      "原位置": "vn-greybox/src/hooks/useTypewriter.ts",
+      "新位置": "02_游戏工程/vn-greybox/src/hooks/useTypewriter.ts",
+      "整理前SHA256": "6e33dd562be6d158a070900b17088ff18e5dc0ee340b09c32714a496ccb7e394"
+    },
+    {
+      "原位置": "vn-greybox/src/visuals/artwork.css",
+      "新位置": "02_游戏工程/vn-greybox/src/visuals/artwork.css",
+      "整理前SHA256": "8d8d749c103f7aa1962bd7c4440989530c0291d07e8a1c968ad47c71ea07223b"
+    },
+    {
+      "原位置": "vn-greybox/src/visuals/artwork.ts",
+      "新位置": "02_游戏工程/vn-greybox/src/visuals/artwork.ts",
+      "整理前SHA256": "4c299be4c68676bc82ef5e9e0bfb236325e2217a003b738ea81d71b8883c931c"
+    },
+    {
+      "原位置": "vn-greybox/src/data/chapter1.ts",
+      "新位置": "02_游戏工程/vn-greybox/src/data/chapter1.ts",
+      "整理前SHA256": "68d7e9c54df4ac8d428bff88f71400f9db66691b9eb77b0d549ca49a15a12372"
+    },
+    {
+      "原位置": "vn-greybox/src/data/chapter5.ts",
+      "新位置": "02_游戏工程/vn-greybox/src/data/chapter5.ts",
+      "整理前SHA256": "acbdde6de158ad39d350cc7514f5681a8bd5c3ae7df629e25d9107c83016f7ca"
+    },
+    {
+      "原位置": "vn-greybox/src/data/chapter4.ts",
+      "新位置": "02_游戏工程/vn-greybox/src/data/chapter4.ts",
+      "整理前SHA256": "e801f60c0b978ea8cd3b9392feb54180a1f20de059bbe2f2b5d2b8d458eedb31"
+    },
+    {
+      "原位置": "vn-greybox/src/data/chapter3.ts",
+      "新位置": "02_游戏工程/vn-greybox/src/data/chapter3.ts",
+      "整理前SHA256": "1355aa99781cf8333b75423a20dd2a06d5f5efa3bf11748b2c52903de846ac42"
+    },
+    {
+      "原位置": "vn-greybox/src/data/chapter2.ts",
+      "新位置": "02_游戏工程/vn-greybox/src/data/chapter2.ts",
+      "整理前SHA256": "5b079c193b779d109126096ef7021533ed53f070d68a14f700e925ba088f60cb"
+    },
+    {
+      "原位置": "vn-greybox/src/data/prePrologue.ts",
+      "新位置": "02_游戏工程/vn-greybox/src/data/prePrologue.ts",
+      "整理前SHA256": "71fa91d72254d88667d1708247b1211b0b4d6b506863bfd0c6fd50968bc4236e"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/metrics/B.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/metrics/B.webp",
+      "整理前SHA256": "5d77c1e92e1f4e99543c6a3f1ec814f23b694f57a1227e478441bd0881908487"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/metrics/C.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/metrics/C.webp",
+      "整理前SHA256": "c39b66665e748fb0a625480f77d72e214f8e6096433b9c5e442e14bab9232557"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/metrics/E.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/metrics/E.webp",
+      "整理前SHA256": "836d268cdabd0785b4b269ba5deef9c5a3cf7a3555772580eabf99bb25a5f307"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/metrics/G.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/metrics/G.webp",
+      "整理前SHA256": "cb4a064b5bf10728925f0f492065136b859a3e75059bd015fbf3f04fd7cdbd20"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/hearing/Q06.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/hearing/Q06.webp",
+      "整理前SHA256": "9be11c05c18118ca8bbf072561bd6fa3f5bcdfea7f85d1d5a6cf9bdba5bc92e5"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/hearing/Q01.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/hearing/Q01.webp",
+      "整理前SHA256": "97c32b41c9f79ae15b17a5cb99768ae89c8b2e35e399d08fdc6d0019540611ea"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/hearing/Q02.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/hearing/Q02.webp",
+      "整理前SHA256": "079417e2a303210b0255733ab015f634d7569496a5205e43d7e57d59dc336bbf"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/hearing/Q03.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/hearing/Q03.webp",
+      "整理前SHA256": "cda486d0cc5babc98e6c9fa0d275f98d928367d7251d263ade11a3966e85b1a9"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/hearing/Q04.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/hearing/Q04.webp",
+      "整理前SHA256": "5269d9f2cda6abe5d5a1a0b01288ec3927404d141edd772cf4422e3370ebf413"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/hearing/Q05.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/hearing/Q05.webp",
+      "整理前SHA256": "d4681c07cbf78583268861eaf845c84cdef389d28276e960fe4df57835830b0e"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/scenes/community.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/scenes/community.webp",
+      "整理前SHA256": "dead1010208a48196ab7cc13f374958edf355d875c417bfc43eaf38831ad41af"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/scenes/county-room.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/scenes/county-room.webp",
+      "整理前SHA256": "3de3b296fbcb7cb8b22436527bb1870c3b25693d26155a79f2ab122447269f20"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/scenes/community-crowd.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/scenes/community-crowd.webp",
+      "整理前SHA256": "5b7c5ce9112be92249a8c36485e9898c6b50677187e4900af2f7ef65752c67a9"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/scenes/hotel.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/scenes/hotel.webp",
+      "整理前SHA256": "921c24ea19b62069def12546983809964ff2853e37e5a055a29d4536fbff28f2"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/scenes/hearing-hall.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/scenes/hearing-hall.webp",
+      "整理前SHA256": "74f1316dad6012b694deb64c8f3b876cc4cd65ba34295c147d64c27bdb1914cc"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/scenes/cabin.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/scenes/cabin.webp",
+      "整理前SHA256": "5e3f7a0a37d652c3780fd323672b41dd75dd1e8642baeccbdcb8a0b2f8862cce"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/scenes/field.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/scenes/field.webp",
+      "整理前SHA256": "f11d3301fffa18da39ab007c5668970dce4d9def2c922c1d90cce7b63388258d"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/scenes/water-map.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/scenes/water-map.webp",
+      "整理前SHA256": "66073b6f5725bf51182f2bc9f4669c27ea1ffb332a214b81c0e6e70fa1eac64b"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/scenes/taxi.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/scenes/taxi.webp",
+      "整理前SHA256": "2ca7713dd2c9e077bddf2d8a1c6b5e2453d346abbb5a5b610c99b07e43746535"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/scenes/water-office.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/scenes/water-office.webp",
+      "整理前SHA256": "be2dc301154ba26a8bc75635c0c5b3bb569ad548efa009ff9d4d71f7b1409b7b"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/scenes/community-talk.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/scenes/community-talk.webp",
+      "整理前SHA256": "ba44e83070779bf372d7bb25d654f699489bc282ed621e26a006d03557d22e66"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/scenes/departure.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/scenes/departure.webp",
+      "整理前SHA256": "6662dbb03ae74054961b2d30a6d880edfcc8615b4e6788f5bb84d07a7bcf26b7"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/cast/SUPPORTER.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/cast/SUPPORTER.webp",
+      "整理前SHA256": "9b623400904972f6b8b500640ae54d479dd6405da6c5a0c5c543d0397c01dd25"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/cast/COUNTY.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/cast/COUNTY.webp",
+      "整理前SHA256": "4b0e9f5d13b9e44245570537bd531a3692dc9d94e6025ecc409967750babc81c"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/cast/HQ.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/cast/HQ.webp",
+      "整理前SHA256": "4a1b9a7a27a2fa8ade83b192f9ee86bb45f4b5398c4ebfdb0d283d95ab406745"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/cast/RESIDENT.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/cast/RESIDENT.webp",
+      "整理前SHA256": "4db40bcdbcf7b45cd79bc150f6ca9c09621c6356b9501e99233309f8c435b452"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/cast/ENV.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/cast/ENV.webp",
+      "整理前SHA256": "981de86248fa0603d996f0467ea1ca18135f40db0577a4b2234f51585786d928"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/cast/WATER.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/cast/WATER.webp",
+      "整理前SHA256": "adcb8c7fc0bdbb361648d576010ac6ee79ccea070f4169bc89f087be82371995"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/cast/REPORTER.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/cast/REPORTER.webp",
+      "整理前SHA256": "9931298a05975e3170da353180e7d270ce45cc580cf36d3eba9fb218b7df7fd0"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/cast/ENGINEER.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/cast/ENGINEER.webp",
+      "整理前SHA256": "0803fab82f0bd3a35c5e385ac4363713c7347c71710aafaba6cb004049d4eecc"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/cast/LIAISON.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/cast/LIAISON.webp",
+      "整理前SHA256": "80eec0899fa6b757657fa612403baabb529abcc3a0503de1152ec5104e429d62"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/endings/B.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/endings/B.webp",
+      "整理前SHA256": "a0bf8fdd3819fa0ef24d3a23004e081abf4fab81b238c3d60886a43942deddec"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/endings/C.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/endings/C.webp",
+      "整理前SHA256": "e15f76509db4872ff7b46174fd39ad8b07da06d750a4f4f4c3481c56bbcbd55b"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/endings/D.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/endings/D.webp",
+      "整理前SHA256": "ac8ed27e29dbdb71bc8bd497e9d33f2db0d4ac7e6c1f077ecdafb2549cd772b5"
+    },
+    {
+      "原位置": "vn-greybox/src/assets/endings/A.webp",
+      "新位置": "02_游戏工程/vn-greybox/src/assets/endings/A.webp",
+      "整理前SHA256": "58f6c2e2ba0534c286c55b7632157d5621e1f953c8352a25148b8711620caaa0"
+    },
+    {
+      "原位置": "vn-greybox/src/engine/hearingCalc.ts",
+      "新位置": "02_游戏工程/vn-greybox/src/engine/hearingCalc.ts",
+      "整理前SHA256": "df289ba6418a09869c816c163d6f9fa61362022856ec4c596fcd9a119460f7ef"
+    },
+    {
+      "原位置": "vn-greybox/src/engine/endingContent.ts",
+      "新位置": "02_游戏工程/vn-greybox/src/engine/endingContent.ts",
+      "整理前SHA256": "74d5a85f6ec8252dcc1be73b29d1148458bc7851ead9a94385b252086badda25"
+    },
+    {
+      "原位置": "vn-greybox/src/engine/gameEngine.ts",
+      "新位置": "02_游戏工程/vn-greybox/src/engine/gameEngine.ts",
+      "整理前SHA256": "9248415c1b76fd9f34027393779294ffbcfbc3cdbd462172f75bf0c17b8ceaba"
+    },
+    {
+      "原位置": "output/第3章_重新设计_视觉小说剧本V0.6.md",
+      "新位置": "01_文档/剧本/单章/第3章_重新设计_视觉小说剧本V0.6.md",
+      "整理前SHA256": "4b7709552611dd68cc0207779238190c9e2ac434ccd8b5eb22a3cd39abfa5ab6"
+    },
+    {
+      "原位置": "output/第3章_重新设计_视觉小说剧本V0.7.md",
+      "新位置": "01_文档/剧本/单章/第3章_重新设计_视觉小说剧本V0.7.md",
+      "整理前SHA256": "06c2e39484c22c2e224492fa354befd9075006da6dd79bb8344d3526725e2abe"
+    },
+    {
+      "原位置": "output/第5章_沙漠中的机器_视觉小说剧本V0.1.md",
+      "新位置": "01_文档/剧本/单章/第5章_沙漠中的机器_视觉小说剧本V0.1.md",
+      "整理前SHA256": "502dcb49e369ef912c7ef825061415e8a887425e68f9e8e07473518a99055a67"
+    },
+    {
+      "原位置": "output/第4章_公共利益_视觉小说剧本V0.1.md",
+      "新位置": "01_文档/剧本/单章/第4章_公共利益_视觉小说剧本V0.1.md",
+      "整理前SHA256": "a9a9c5d99a425a89488d704e295b5ae87ff5fc5644fe8cea4b7d4c43750e454f"
+    },
+    {
+      "原位置": "output/第3章_重新设计_视觉小说剧本V0.5.md",
+      "新位置": "01_文档/剧本/单章/第3章_重新设计_视觉小说剧本V0.5.md",
+      "整理前SHA256": "20cf9b320901cefe15e7b8fa45dc259f8630d772db3000dde35300ddaaf6f344"
+    },
+    {
+      "原位置": "output/pdf/大实践_六章总结与详细流程图.pdf",
+      "新位置": "01_文档/PDF/大实践_六章总结与详细流程图.pdf",
+      "整理前SHA256": "57744cabeede615005010c0d61937b7a6d4406b317cdfebb3711dfd5db25ca49"
+    },
+    {
+      "原位置": "output/pdf/大实践_第1—5章_剧本V7.pdf",
+      "新位置": "01_文档/PDF/大实践_第1—5章_剧本V7.pdf",
+      "整理前SHA256": "233e2b6830cb2f4ad0ad6e10cb9b366c9ab272ed826fb83de161373c88caa5aa"
+    },
+    {
+      "原位置": "output/合并整理/大实践_第1—5章_统一格式精简合订版V2.md",
+      "新位置": "01_文档/剧本/合并整理/大实践_第1—5章_统一格式精简合订版V2.md",
+      "整理前SHA256": "10760d1f667e679d7638ced55565b13238f454683c1f3cc2a863a32812fe6f52"
+    },
+    {
+      "原位置": "output/合并整理/大实践_第1—5章_统一格式精简合订版V6.md",
+      "新位置": "01_文档/剧本/合并整理/大实践_第1—5章_统一格式精简合订版V6.md",
+      "整理前SHA256": "7121b34792666af31c7d56348fffbd6b098bb51f9f3703a1713787015a4f9672"
+    },
+    {
+      "原位置": "output/合并整理/大实践_第1—5章_统一格式精简合订版V7.md",
+      "新位置": "01_文档/剧本/合并整理/大实践_第1—5章_统一格式精简合订版V7.md",
+      "整理前SHA256": "3a845fbecfd659d6b7f4a7e738b968feb4e6b760e318855550c09cd88953f417"
+    },
+    {
+      "原位置": "output/合并整理/大实践_第1—5章_统一格式精简合订版V3.md",
+      "新位置": "01_文档/剧本/合并整理/大实践_第1—5章_统一格式精简合订版V3.md",
+      "整理前SHA256": "b0f683c5b03e993d0ae18d72be9c1634bf88b3747ba1a387e3c138995dfab21c"
+    },
+    {
+      "原位置": "output/合并整理/大实践_第1—5章_统一格式精简合订版V4.md",
+      "新位置": "01_文档/剧本/合并整理/大实践_第1—5章_统一格式精简合订版V4.md",
+      "整理前SHA256": "8e68bf1531b05ebeb732426d7079afe50c37b17bf6a111dbe1c31d6c7cd719db"
+    },
+    {
+      "原位置": "output/合并整理/大实践_第1—5章_统一格式精简合订版.md",
+      "新位置": "01_文档/剧本/合并整理/大实践_第1—5章_统一格式精简合订版.md",
+      "整理前SHA256": "638a7a4dd52e4bd81a179e0a75b93707ed46f74e36acdfaff40c91021773955a"
+    },
+    {
+      "原位置": "output/合并整理/大实践_第1—5章_统一格式精简合订版V5.md",
+      "新位置": "01_文档/剧本/合并整理/大实践_第1—5章_统一格式精简合订版V5.md",
+      "整理前SHA256": "4b508e61ef011d8d08dd28ce029aab2732f7a073fcb7353f677f00509467e275"
+    },
+    {
+      "原位置": "output/合并整理/大实践_第1—5章_统一格式完整合订版.md",
+      "新位置": "01_文档/剧本/合并整理/大实践_第1—5章_统一格式完整合订版.md",
+      "整理前SHA256": "2b19c06a753e35daf956dcb4732297931bc72cbea0268a8bd71d45b060edbe42"
+    },
+    {
+      "原位置": "story-editor/verify.cjs",
+      "新位置": "02_游戏工程/流程工具/story-editor/verify.cjs",
+      "整理前SHA256": "61d27f40a2c0cfd17d5eb9032eb80fa216bb15ca1591f4215041ded9f82426a6"
+    },
+    {
+      "原位置": "story-editor/story_flow_editor.chapters.html",
+      "新位置": "02_游戏工程/流程工具/story-editor/story_flow_editor.chapters.html",
+      "整理前SHA256": "8a6f9a601de182168959389d914c0146c9cfffd7bd85a1e1bb4fde7667f1b4a6"
+    },
+    {
+      "原位置": "story-editor/story_flow_editor.flat-canvas.html",
+      "新位置": "02_游戏工程/流程工具/story-editor/story_flow_editor.flat-canvas.html",
+      "整理前SHA256": "def6da5478da48b715c06ddaaaf30c87956d23a4195358d01a90ede017571e88"
+    },
+    {
+      "原位置": "story-editor/story_flow_editor.original.html",
+      "新位置": "02_游戏工程/流程工具/story-editor/story_flow_editor.original.html",
+      "整理前SHA256": "4d7e2b6d5467bf88f688276268b8212c7aa32b51199ce911589a4c731553e1d2"
+    },
+    {
+      "原位置": "story-editor/verify-scenes.cjs",
+      "新位置": "02_游戏工程/流程工具/story-editor/verify-scenes.cjs",
+      "整理前SHA256": "9034e6ce5541ca31190b214df3e6f28c6d4dae1e0873cfcd5d84b31eea916914"
+    },
+    {
+      "原位置": "simple-flow/dist/index.html",
+      "新位置": "02_游戏工程/流程工具/simple-flow/dist/index.html",
+      "整理前SHA256": "9037e41dbf567ab53c3d9523fa6ab21cc44433c0800d4b793a4c9054944409cf"
+    },
+    {
+      "原位置": "simple-flow/.openai/hosting.json",
+      "新位置": "02_游戏工程/流程工具/simple-flow/.openai/hosting.json",
+      "整理前SHA256": "754a6799389a177e7df426cf3d2e17eb3deab035d544559efde03374f66d3c13"
+    },
+    {
+      "原位置": "docs/CORE_GAME_DESIGN.md",
+      "新位置": "01_文档/游戏设计/CORE_GAME_DESIGN.md",
+      "整理前SHA256": "60bf33ad480911cfcfb67c1b8e21dbfd58248b8371d2952c723fe7832d9f8106"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/index.html",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/index.html",
+      "整理前SHA256": "6fa467f8e03e3a1599dc6fae6a9d246fdd46bfa11ec69baa6b5631098ad43be4"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/.gitignore",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/.gitignore",
+      "整理前SHA256": "3a3bcf768c25d0483b1e4b81f5a2879def4f8160c994929ae3a997511dbd84ae"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/package-lock.json",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/package-lock.json",
+      "整理前SHA256": "c8964825ec93d3ae0731ee6f77f4fe388c34ca92c2f796daf5d9aeb09f5a1f22"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/package.json",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/package.json",
+      "整理前SHA256": "f6342de72ac3d24b1d85819e381a8f2d7134a76645ce501d84290520d93fe7a4"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/tsconfig.json",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/tsconfig.json",
+      "整理前SHA256": "dba5a906283e7da3fb14bc435cc4bd7d3d6e99382cd135ec2a621c42066043ad"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/vite.config.ts",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/vite.config.ts",
+      "整理前SHA256": "48edbc7f1e8110eafe5bf758a71f4f1043d419a7389b0df4d67669f293c74aba"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/index.html",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/index.html",
+      "整理前SHA256": "3c070440e03bf62be9a0390bc9dbe401d7bfedb1a2d96ed0d7eec98d5ee35d7f"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/taxi-BBt7Al2W.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/taxi-BBt7Al2W.webp",
+      "整理前SHA256": "2ca7713dd2c9e077bddf2d8a1c6b5e2453d346abbb5a5b610c99b07e43746535"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/departure-B2zydLZG.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/departure-B2zydLZG.webp",
+      "整理前SHA256": "6662dbb03ae74054961b2d30a6d880edfcc8615b4e6788f5bb84d07a7bcf26b7"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/SUPPORTER-C2pESDpF.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/SUPPORTER-C2pESDpF.webp",
+      "整理前SHA256": "9b623400904972f6b8b500640ae54d479dd6405da6c5a0c5c543d0397c01dd25"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/community-crowd-DmJJgs-N.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/community-crowd-DmJJgs-N.webp",
+      "整理前SHA256": "5b7c5ce9112be92249a8c36485e9898c6b50677187e4900af2f7ef65752c67a9"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/COUNTY-xCoJTSrV.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/COUNTY-xCoJTSrV.webp",
+      "整理前SHA256": "4b0e9f5d13b9e44245570537bd531a3692dc9d94e6025ecc409967750babc81c"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/D-C_Y4Ka8Y.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/D-C_Y4Ka8Y.webp",
+      "整理前SHA256": "ac8ed27e29dbdb71bc8bd497e9d33f2db0d4ac7e6c1f077ecdafb2549cd772b5"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/A-nyt1M6q2.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/A-nyt1M6q2.webp",
+      "整理前SHA256": "58f6c2e2ba0534c286c55b7632157d5621e1f953c8352a25148b8711620caaa0"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/WATER-DJrzwVoM.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/WATER-DJrzwVoM.webp",
+      "整理前SHA256": "adcb8c7fc0bdbb361648d576010ac6ee79ccea070f4169bc89f087be82371995"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/LIAISON-BkymPTTk.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/LIAISON-BkymPTTk.webp",
+      "整理前SHA256": "80eec0899fa6b757657fa612403baabb529abcc3a0503de1152ec5104e429d62"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/hotel-Ctv5wbrG.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/hotel-Ctv5wbrG.webp",
+      "整理前SHA256": "921c24ea19b62069def12546983809964ff2853e37e5a055a29d4536fbff28f2"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/index-DzV4QhOM.js",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/index-DzV4QhOM.js",
+      "整理前SHA256": "41caca2d9068d4a993bc2ad110adf1bd1d8c8017bc8016ad11599a9c2564ca46"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/water-office-D3ndAF8I.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/water-office-D3ndAF8I.webp",
+      "整理前SHA256": "be2dc301154ba26a8bc75635c0c5b3bb569ad548efa009ff9d4d71f7b1409b7b"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/Q01-C01sgnTd.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/Q01-C01sgnTd.webp",
+      "整理前SHA256": "97c32b41c9f79ae15b17a5cb99768ae89c8b2e35e399d08fdc6d0019540611ea"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/Q03-sYZIj1iQ.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/Q03-sYZIj1iQ.webp",
+      "整理前SHA256": "cda486d0cc5babc98e6c9fa0d275f98d928367d7251d263ade11a3966e85b1a9"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/water-map-BuecCA2Z.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/water-map-BuecCA2Z.webp",
+      "整理前SHA256": "66073b6f5725bf51182f2bc9f4669c27ea1ffb332a214b81c0e6e70fa1eac64b"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/Q05-w463HFUv.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/Q05-w463HFUv.webp",
+      "整理前SHA256": "d4681c07cbf78583268861eaf845c84cdef389d28276e960fe4df57835830b0e"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/ENGINEER-D-R6nStH.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/ENGINEER-D-R6nStH.webp",
+      "整理前SHA256": "0803fab82f0bd3a35c5e385ac4363713c7347c71710aafaba6cb004049d4eecc"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/county-room--E3QTfUX.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/county-room--E3QTfUX.webp",
+      "整理前SHA256": "3de3b296fbcb7cb8b22436527bb1870c3b25693d26155a79f2ab122447269f20"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/Q04-CQ6aE9Bm.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/Q04-CQ6aE9Bm.webp",
+      "整理前SHA256": "5269d9f2cda6abe5d5a1a0b01288ec3927404d141edd772cf4422e3370ebf413"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/community-talk-CuXbKK_v.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/community-talk-CuXbKK_v.webp",
+      "整理前SHA256": "ba44e83070779bf372d7bb25d654f699489bc282ed621e26a006d03557d22e66"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/community-haM7cYvs.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/community-haM7cYvs.webp",
+      "整理前SHA256": "dead1010208a48196ab7cc13f374958edf355d875c417bfc43eaf38831ad41af"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/Q02-CuyC-PHK.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/Q02-CuyC-PHK.webp",
+      "整理前SHA256": "079417e2a303210b0255733ab015f634d7569496a5205e43d7e57d59dc336bbf"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/ENV-Bm1K8T7a.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/ENV-Bm1K8T7a.webp",
+      "整理前SHA256": "981de86248fa0603d996f0467ea1ca18135f40db0577a4b2234f51585786d928"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/index-BFe6B2P4.css",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/index-BFe6B2P4.css",
+      "整理前SHA256": "bd6d859d4d6818356d733a5331845063ce32793813014ba29d468ca662ceb8fc"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/field-LdAWJ4UY.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/field-LdAWJ4UY.webp",
+      "整理前SHA256": "f11d3301fffa18da39ab007c5668970dce4d9def2c922c1d90cce7b63388258d"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/B-C-PS5PqH.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/B-C-PS5PqH.webp",
+      "整理前SHA256": "a0bf8fdd3819fa0ef24d3a23004e081abf4fab81b238c3d60886a43942deddec"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/cabin-B3YXO9Ao.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/cabin-B3YXO9Ao.webp",
+      "整理前SHA256": "5e3f7a0a37d652c3780fd323672b41dd75dd1e8642baeccbdcb8a0b2f8862cce"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/REPORTER-CDz6xzgI.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/REPORTER-CDz6xzgI.webp",
+      "整理前SHA256": "9931298a05975e3170da353180e7d270ce45cc580cf36d3eba9fb218b7df7fd0"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/RESIDENT-CxlGJFJR.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/RESIDENT-CxlGJFJR.webp",
+      "整理前SHA256": "4db40bcdbcf7b45cd79bc150f6ca9c09621c6356b9501e99233309f8c435b452"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/Q06-C-wzbXQs.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/Q06-C-wzbXQs.webp",
+      "整理前SHA256": "9be11c05c18118ca8bbf072561bd6fa3f5bcdfea7f85d1d5a6cf9bdba5bc92e5"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/HQ-B-udWQpn.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/HQ-B-udWQpn.webp",
+      "整理前SHA256": "4a1b9a7a27a2fa8ade83b192f9ee86bb45f4b5398c4ebfdb0d283d95ab406745"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/C-7t8RNCjd.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/C-7t8RNCjd.webp",
+      "整理前SHA256": "e15f76509db4872ff7b46174fd39ad8b07da06d750a4f4f4c3481c56bbcbd55b"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/dist/assets/hearing-hall-DSPBRGrW.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/dist/assets/hearing-hall-DSPBRGrW.webp",
+      "整理前SHA256": "74f1316dad6012b694deb64c8f3b876cc4cd65ba34295c147d64c27bdb1914cc"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/source/chapter3-original.md",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/source/chapter3-original.md",
+      "整理前SHA256": "d96cbbdd1b5b780a1ccbd23760a0e6bcf6c44e0f48922a05e451edcc34418fc4"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/source/chapter5-original.md",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/source/chapter5-original.md",
+      "整理前SHA256": "5bd804b806b1874b5a237a14450ba20e9f5c2c00fb9f632b417b54a678d2c79d"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/source/chapter2-original.md",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/source/chapter2-original.md",
+      "整理前SHA256": "29e19c4ea67bf6c8089688d949bdd6227d78142b6fb8addfce7df60dd794739c"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/source/chapter1-original.md",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/source/chapter1-original.md",
+      "整理前SHA256": "8eff9a74d818d062b89b025f8f1a0a24ba2fa770e3450da91befd59343dda4b4"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/source/chapter4-original.md",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/source/chapter4-original.md",
+      "整理前SHA256": "f3a920a12c942d97749c9e326be5c0e8d9ca3a3d47cbf647bebf6c4701a6e19b"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/tests/engine.test.ts",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/tests/engine.test.ts",
+      "整理前SHA256": "92542b8ade84b2740eea859efa303240bafa327a6a384a3f60a2606d44e466bc"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/tests/hearing.test.ts",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/tests/hearing.test.ts",
+      "整理前SHA256": "8c62fed1fefbdd6b00e3b479dfbe8d2821062331e43a5a954355174801172a16"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/tests/chapters.test.ts",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/tests/chapters.test.ts",
+      "整理前SHA256": "a637cacede1f9cd1aee0285ec1e6dbecc569b8657aeeaa24d727277448c1cf8a"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/.openai/hosting.json",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/.openai/hosting.json",
+      "整理前SHA256": "ae5b2fd420399c90dd7c579e89d7b5b1b42aa269e8790540173bdeffd58a2280"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/App.tsx",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/App.tsx",
+      "整理前SHA256": "6aff82f811a05a73c515c9c0755f9bb5ad39b64b060b50fa753364f8f3c3c9ef"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/main.tsx",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/main.tsx",
+      "整理前SHA256": "9174af2d556bbddfb05d7820f0086cebcddcd9dd7854ac4c4b6c474098edfa47"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/App.css",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/App.css",
+      "整理前SHA256": "4173360a4fd767cf3ab241aa801855fb9297f64bffa03e3f3e6102ea3bb2dc12"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/index.css",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/index.css",
+      "整理前SHA256": "8146bee0c004f38b0af4cce89338564585dde10872c1f1c38940e47234743fba"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/types/game.ts",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/types/game.ts",
+      "整理前SHA256": "3260687f8db36cac9da4f8a2dc58f5b3fa5e7b5f36ebf16322f4b9ae78d379b0"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/components/HearingCard.tsx",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/components/HearingCard.tsx",
+      "整理前SHA256": "d1512dc4f404e6ea4586fc58f504b7173f4bb6fe235c38a5d77cd22c1224360b"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/components/MapInvestigator.tsx",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/components/MapInvestigator.tsx",
+      "整理前SHA256": "69f3416455a48f8cd10a91953493d19ec21f41de965db5b2d8570b208c503bd6"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/components/DocumentModal.tsx",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/components/DocumentModal.tsx",
+      "整理前SHA256": "19cbb0afd5885d9d9bde6d6faccf03a45eb7f41df9edd79108e0a28fb448ef58"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/components/EndingScreen.tsx",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/components/EndingScreen.tsx",
+      "整理前SHA256": "7e60d3aa65309bb50a6c125d15b178dbd9c17d06315e5beef7f17e70cc114172"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/components/EndSummary.tsx",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/components/EndSummary.tsx",
+      "整理前SHA256": "34f744fd7b5d36f3450b2a2906dac1b68097b0e165654f8cc4194fa191277d6b"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/components/ScoreBoard.tsx",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/components/ScoreBoard.tsx",
+      "整理前SHA256": "d0a9efe68e6fdcaec5694af9bb989e27d787701b5f4dfe188f213cf33a49ba75"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/components/DialogueBox.tsx",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/components/DialogueBox.tsx",
+      "整理前SHA256": "0e4e125422a92af95ce107a43eb5801257311a2950037c46d3404593ffc9305b"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/components/SettlementModal.tsx",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/components/SettlementModal.tsx",
+      "整理前SHA256": "7b021a8eca7ec0c87bbde4529841cc8bd5f472310ebc42ed740eb2600aa24a0b"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/components/CustomSlot.tsx",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/components/CustomSlot.tsx",
+      "整理前SHA256": "e2f8fbf8c17f754ec7aa14f63dd890547ca1ea1204479115798872bff0935cda"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/components/DebugBar.tsx",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/components/DebugBar.tsx",
+      "整理前SHA256": "1ded98b86fd3a64ad6f8afeb342f23851f9dd63e292de7ede36c9ee48e19d94e"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/components/ModalFrame.tsx",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/components/ModalFrame.tsx",
+      "整理前SHA256": "120c9340784b242e7656aaa2d76ad251bbc3c6099cb3bc98084a5e48633bac97"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/components/CastAvatar.tsx",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/components/CastAvatar.tsx",
+      "整理前SHA256": "56443cf727ac0074007241353d7b1f9393bd00e222372b0ce82956e33fe569e6"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/components/HubMenu.tsx",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/components/HubMenu.tsx",
+      "整理前SHA256": "3459a243a45d7396b7927fc523ee421ad9ac74baac927a291059c5fbf25f1085"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/components/PipeConnector.tsx",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/components/PipeConnector.tsx",
+      "整理前SHA256": "de25ae888437b17245f559b8105ca1c1d9052abe5b943a102db6f8deaaad9470"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/hooks/useTypewriter.ts",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/hooks/useTypewriter.ts",
+      "整理前SHA256": "6e33dd562be6d158a070900b17088ff18e5dc0ee340b09c32714a496ccb7e394"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/visuals/artwork.css",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/visuals/artwork.css",
+      "整理前SHA256": "8d8d749c103f7aa1962bd7c4440989530c0291d07e8a1c968ad47c71ea07223b"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/visuals/artwork.ts",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/visuals/artwork.ts",
+      "整理前SHA256": "4c299be4c68676bc82ef5e9e0bfb236325e2217a003b738ea81d71b8883c931c"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/data/chapter1.ts",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/data/chapter1.ts",
+      "整理前SHA256": "68d7e9c54df4ac8d428bff88f71400f9db66691b9eb77b0d549ca49a15a12372"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/data/chapter5.ts",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/data/chapter5.ts",
+      "整理前SHA256": "acbdde6de158ad39d350cc7514f5681a8bd5c3ae7df629e25d9107c83016f7ca"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/data/chapter4.ts",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/data/chapter4.ts",
+      "整理前SHA256": "e801f60c0b978ea8cd3b9392feb54180a1f20de059bbe2f2b5d2b8d458eedb31"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/data/chapter3.ts",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/data/chapter3.ts",
+      "整理前SHA256": "1355aa99781cf8333b75423a20dd2a06d5f5efa3bf11748b2c52903de846ac42"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/data/chapter2.ts",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/data/chapter2.ts",
+      "整理前SHA256": "5b079c193b779d109126096ef7021533ed53f070d68a14f700e925ba088f60cb"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/metrics/B.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/metrics/B.webp",
+      "整理前SHA256": "5d77c1e92e1f4e99543c6a3f1ec814f23b694f57a1227e478441bd0881908487"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/metrics/C.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/metrics/C.webp",
+      "整理前SHA256": "c39b66665e748fb0a625480f77d72e214f8e6096433b9c5e442e14bab9232557"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/metrics/E.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/metrics/E.webp",
+      "整理前SHA256": "836d268cdabd0785b4b269ba5deef9c5a3cf7a3555772580eabf99bb25a5f307"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/metrics/G.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/metrics/G.webp",
+      "整理前SHA256": "cb4a064b5bf10728925f0f492065136b859a3e75059bd015fbf3f04fd7cdbd20"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/hearing/Q06.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/hearing/Q06.webp",
+      "整理前SHA256": "9be11c05c18118ca8bbf072561bd6fa3f5bcdfea7f85d1d5a6cf9bdba5bc92e5"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/hearing/Q01.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/hearing/Q01.webp",
+      "整理前SHA256": "97c32b41c9f79ae15b17a5cb99768ae89c8b2e35e399d08fdc6d0019540611ea"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/hearing/Q02.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/hearing/Q02.webp",
+      "整理前SHA256": "079417e2a303210b0255733ab015f634d7569496a5205e43d7e57d59dc336bbf"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/hearing/Q03.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/hearing/Q03.webp",
+      "整理前SHA256": "cda486d0cc5babc98e6c9fa0d275f98d928367d7251d263ade11a3966e85b1a9"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/hearing/Q04.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/hearing/Q04.webp",
+      "整理前SHA256": "5269d9f2cda6abe5d5a1a0b01288ec3927404d141edd772cf4422e3370ebf413"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/hearing/Q05.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/hearing/Q05.webp",
+      "整理前SHA256": "d4681c07cbf78583268861eaf845c84cdef389d28276e960fe4df57835830b0e"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/scenes/community.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/scenes/community.webp",
+      "整理前SHA256": "dead1010208a48196ab7cc13f374958edf355d875c417bfc43eaf38831ad41af"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/scenes/county-room.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/scenes/county-room.webp",
+      "整理前SHA256": "3de3b296fbcb7cb8b22436527bb1870c3b25693d26155a79f2ab122447269f20"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/scenes/community-crowd.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/scenes/community-crowd.webp",
+      "整理前SHA256": "5b7c5ce9112be92249a8c36485e9898c6b50677187e4900af2f7ef65752c67a9"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/scenes/hotel.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/scenes/hotel.webp",
+      "整理前SHA256": "921c24ea19b62069def12546983809964ff2853e37e5a055a29d4536fbff28f2"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/scenes/hearing-hall.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/scenes/hearing-hall.webp",
+      "整理前SHA256": "74f1316dad6012b694deb64c8f3b876cc4cd65ba34295c147d64c27bdb1914cc"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/scenes/cabin.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/scenes/cabin.webp",
+      "整理前SHA256": "5e3f7a0a37d652c3780fd323672b41dd75dd1e8642baeccbdcb8a0b2f8862cce"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/scenes/field.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/scenes/field.webp",
+      "整理前SHA256": "f11d3301fffa18da39ab007c5668970dce4d9def2c922c1d90cce7b63388258d"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/scenes/water-map.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/scenes/water-map.webp",
+      "整理前SHA256": "66073b6f5725bf51182f2bc9f4669c27ea1ffb332a214b81c0e6e70fa1eac64b"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/scenes/taxi.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/scenes/taxi.webp",
+      "整理前SHA256": "2ca7713dd2c9e077bddf2d8a1c6b5e2453d346abbb5a5b610c99b07e43746535"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/scenes/water-office.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/scenes/water-office.webp",
+      "整理前SHA256": "be2dc301154ba26a8bc75635c0c5b3bb569ad548efa009ff9d4d71f7b1409b7b"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/scenes/community-talk.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/scenes/community-talk.webp",
+      "整理前SHA256": "ba44e83070779bf372d7bb25d654f699489bc282ed621e26a006d03557d22e66"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/scenes/departure.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/scenes/departure.webp",
+      "整理前SHA256": "6662dbb03ae74054961b2d30a6d880edfcc8615b4e6788f5bb84d07a7bcf26b7"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/cast/SUPPORTER.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/cast/SUPPORTER.webp",
+      "整理前SHA256": "9b623400904972f6b8b500640ae54d479dd6405da6c5a0c5c543d0397c01dd25"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/cast/COUNTY.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/cast/COUNTY.webp",
+      "整理前SHA256": "4b0e9f5d13b9e44245570537bd531a3692dc9d94e6025ecc409967750babc81c"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/cast/HQ.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/cast/HQ.webp",
+      "整理前SHA256": "4a1b9a7a27a2fa8ade83b192f9ee86bb45f4b5398c4ebfdb0d283d95ab406745"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/cast/RESIDENT.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/cast/RESIDENT.webp",
+      "整理前SHA256": "4db40bcdbcf7b45cd79bc150f6ca9c09621c6356b9501e99233309f8c435b452"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/cast/ENV.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/cast/ENV.webp",
+      "整理前SHA256": "981de86248fa0603d996f0467ea1ca18135f40db0577a4b2234f51585786d928"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/cast/WATER.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/cast/WATER.webp",
+      "整理前SHA256": "adcb8c7fc0bdbb361648d576010ac6ee79ccea070f4169bc89f087be82371995"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/cast/REPORTER.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/cast/REPORTER.webp",
+      "整理前SHA256": "9931298a05975e3170da353180e7d270ce45cc580cf36d3eba9fb218b7df7fd0"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/cast/ENGINEER.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/cast/ENGINEER.webp",
+      "整理前SHA256": "0803fab82f0bd3a35c5e385ac4363713c7347c71710aafaba6cb004049d4eecc"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/cast/LIAISON.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/cast/LIAISON.webp",
+      "整理前SHA256": "80eec0899fa6b757657fa612403baabb529abcc3a0503de1152ec5104e429d62"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/endings/B.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/endings/B.webp",
+      "整理前SHA256": "a0bf8fdd3819fa0ef24d3a23004e081abf4fab81b238c3d60886a43942deddec"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/endings/C.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/endings/C.webp",
+      "整理前SHA256": "e15f76509db4872ff7b46174fd39ad8b07da06d750a4f4f4c3481c56bbcbd55b"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/endings/D.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/endings/D.webp",
+      "整理前SHA256": "ac8ed27e29dbdb71bc8bd497e9d33f2db0d4ac7e6c1f077ecdafb2549cd772b5"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/assets/endings/A.webp",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/assets/endings/A.webp",
+      "整理前SHA256": "58f6c2e2ba0534c286c55b7632157d5621e1f953c8352a25148b8711620caaa0"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/engine/hearingCalc.ts",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/engine/hearingCalc.ts",
+      "整理前SHA256": "df289ba6418a09869c816c163d6f9fa61362022856ec4c596fcd9a119460f7ef"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/engine/endingContent.ts",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/engine/endingContent.ts",
+      "整理前SHA256": "74d5a85f6ec8252dcc1be73b29d1148458bc7851ead9a94385b252086badda25"
+    },
+    {
+      "原位置": ".vn-greybox-sites.iS3NUw/src/engine/gameEngine.ts",
+      "新位置": "02_游戏工程/历史备份/vn-greybox-sites/src/engine/gameEngine.ts",
+      "整理前SHA256": "e926b0ae46e67f4e6e512eea931affa3e9343c63b727598f7c2009f5e4398c7a"
+    },
+    {
+      "原位置": "tmp/pdfs/page-29.png",
+      "新位置": "99_归档/PDF生成与校对/page-29.png",
+      "整理前SHA256": "b8882708e6337a032a93f7438489d25204e824146acd7517127b9d3f527f60a0"
+    },
+    {
+      "原位置": "tmp/pdfs/page-15.png",
+      "新位置": "99_归档/PDF生成与校对/page-15.png",
+      "整理前SHA256": "3869a5f99aad36024ba15f48897aa8c088845507a6c0b55dd6de6c88833aff1e"
+    },
+    {
+      "原位置": "tmp/pdfs/page-01.png",
+      "新位置": "99_归档/PDF生成与校对/page-01.png",
+      "整理前SHA256": "74448dc82a27ae634942fe85afd25ef0dd8b3270740eb2ba4de8bdb4fc2bfe00"
+    },
+    {
+      "原位置": "tmp/pdfs/final-37.png",
+      "新位置": "99_归档/PDF生成与校对/final-37.png",
+      "整理前SHA256": "3caab9e82b463ff7a7462fed3d70d5b2204a57b357df4d71a3b508d189fedea6"
+    },
+    {
+      "原位置": "tmp/pdfs/final-23.png",
+      "新位置": "99_归档/PDF生成与校对/final-23.png",
+      "整理前SHA256": "60723a750537c065a04246fffb2a7aa69909fe606e6f963c19183e47f10a96b7"
+    },
+    {
+      "原位置": "tmp/pdfs/final-22.png",
+      "新位置": "99_归档/PDF生成与校对/final-22.png",
+      "整理前SHA256": "7eed6cb8e2d7f3ce12cfd5398dfed4ec4df8f7a3c70affe83c01cabc2c11a072"
+    },
+    {
+      "原位置": "tmp/pdfs/final-36.png",
+      "新位置": "99_归档/PDF生成与校对/final-36.png",
+      "整理前SHA256": "26bb59df4362ba39079ef60bcfc7ed763e906fecdb67b551ec1f4644cff55184"
+    },
+    {
+      "原位置": "tmp/pdfs/page-14.png",
+      "新位置": "99_归档/PDF生成与校对/page-14.png",
+      "整理前SHA256": "93e08f68c794bb17cb8ed1f6452d40a6b122d09f67124615b0a9eea9461679c9"
+    },
+    {
+      "原位置": "tmp/pdfs/page-28.png",
+      "新位置": "99_归档/PDF生成与校对/page-28.png",
+      "整理前SHA256": "b7b52a2f8f44695ad2cb7d76dce9c57af8f9cc31ca2eac60336887341714d67f"
+    },
+    {
+      "原位置": "tmp/pdfs/page-02.png",
+      "新位置": "99_归档/PDF生成与校对/page-02.png",
+      "整理前SHA256": "9c4cfd8491e264ec0bbfbd2dfa39dbd188b8cf0ac01ce6023295b4e5cdee800a"
+    },
+    {
+      "原位置": "tmp/pdfs/page-16.png",
+      "新位置": "99_归档/PDF生成与校对/page-16.png",
+      "整理前SHA256": "d90a716fe68aedd277a289ffc4475a54ed3531bf9d4411a1c6bea3dea96cc732"
+    },
+    {
+      "原位置": "tmp/pdfs/final-20.png",
+      "新位置": "99_归档/PDF生成与校对/final-20.png",
+      "整理前SHA256": "c2cf882cbd93907d4a661572f4eef1aafe2a3c442b3f78afe2ac46f16d1bd837"
+    },
+    {
+      "原位置": "tmp/pdfs/final-34.png",
+      "新位置": "99_归档/PDF生成与校对/final-34.png",
+      "整理前SHA256": "cb737feaf1eee9e930269eb8bf234290a8f096a2a5a16e5519b5b06d615ff1f7"
+    },
+    {
+      "原位置": "tmp/pdfs/final-08.png",
+      "新位置": "99_归档/PDF生成与校对/final-08.png",
+      "整理前SHA256": "6d142ecc7312eb01ce3a2b2e0c64c3b1760404e95be2c3ab4bb0fea1dbfc43c0"
+    },
+    {
+      "原位置": "tmp/pdfs/final-09.png",
+      "新位置": "99_归档/PDF生成与校对/final-09.png",
+      "整理前SHA256": "ad74c6d3b92113de6c9a6862f1fc9f41a98c2165dce03d884cf86bf39f3a69a0"
+    },
+    {
+      "原位置": "tmp/pdfs/final-35.png",
+      "新位置": "99_归档/PDF生成与校对/final-35.png",
+      "整理前SHA256": "04e49018901bface6774181a1f26f686a86b66e21a466e325321ff3f46f11a61"
+    },
+    {
+      "原位置": "tmp/pdfs/final-21.png",
+      "新位置": "99_归档/PDF生成与校对/final-21.png",
+      "整理前SHA256": "0207cc56f7573971679922adf90c9c67fa05270a5a349e6e09834a79ac128671"
+    },
+    {
+      "原位置": "tmp/pdfs/page-17.png",
+      "新位置": "99_归档/PDF生成与校对/page-17.png",
+      "整理前SHA256": "d3c10b42ced89c21f2af5a7ef612587b05ca116401419ccefc9330abbedcd4d8"
+    },
+    {
+      "原位置": "tmp/pdfs/page-03.png",
+      "新位置": "99_归档/PDF生成与校对/page-03.png",
+      "整理前SHA256": "bd4cac9c00e0cff79fa9c3c5f64eb489247af833c8dbdd57fb99f2b12aec5972"
+    },
+    {
+      "原位置": "tmp/pdfs/page-07.png",
+      "新位置": "99_归档/PDF生成与校对/page-07.png",
+      "整理前SHA256": "d28ffef4cc1db6eb2cfdbf3a2a9f13b3c11eddc8a2a68dc1157f8256b854ea05"
+    },
+    {
+      "原位置": "tmp/pdfs/page-13.png",
+      "新位置": "99_归档/PDF生成与校对/page-13.png",
+      "整理前SHA256": "d9c33caf3dfd3d8176042feb66e81191f6b19a3eb0e604143664f00bd2fc8c1a"
+    },
+    {
+      "原位置": "tmp/pdfs/final-19.png",
+      "新位置": "99_归档/PDF生成与校对/final-19.png",
+      "整理前SHA256": "9810c45b384775b337bf519606169c58660c5e8a33ede28cda21f95fe2919e25"
+    },
+    {
+      "原位置": "tmp/pdfs/final-25.png",
+      "新位置": "99_归档/PDF生成与校对/final-25.png",
+      "整理前SHA256": "57024a54cc8d39d4c64838004dd3fbd288c204716e8cab6bff6d59ff0a4bdcd1"
+    },
+    {
+      "原位置": "tmp/pdfs/final-31.png",
+      "新位置": "99_归档/PDF生成与校对/final-31.png",
+      "整理前SHA256": "dfe5e3533bb745edd1e2f845cdfb37392758fd3e9702e2dfbcaec93044689a60"
+    },
+    {
+      "原位置": "tmp/pdfs/final-30.png",
+      "新位置": "99_归档/PDF生成与校对/final-30.png",
+      "整理前SHA256": "0ee224b597ba653f1e0e13ae26f73411d68873e2c7986489eaec360e2157a4d0"
+    },
+    {
+      "原位置": "tmp/pdfs/final-24.png",
+      "新位置": "99_归档/PDF生成与校对/final-24.png",
+      "整理前SHA256": "1c0f2edbd85a6d6d5455185d46ea0cd85b8abd39d65a927da05b794d1e38d0ae"
+    },
+    {
+      "原位置": "tmp/pdfs/final-18.png",
+      "新位置": "99_归档/PDF生成与校对/final-18.png",
+      "整理前SHA256": "46fb945e6ecd3e3a4cb31807876adcc52cc71ee49ed5dd5322c0c460ecce345c"
+    },
+    {
+      "原位置": "tmp/pdfs/page-12.png",
+      "新位置": "99_归档/PDF生成与校对/page-12.png",
+      "整理前SHA256": "a2aa434218341a7bd2a5437e9f2a6b29765b33dc24c033ad909178e545518617"
+    },
+    {
+      "原位置": "tmp/pdfs/page-06.png",
+      "新位置": "99_归档/PDF生成与校对/page-06.png",
+      "整理前SHA256": "f8c1d28dfca2cc4005399dbc8badf53974a8d5043ec662a16bd228b3e34a4de0"
+    },
+    {
+      "原位置": "tmp/pdfs/page-10.png",
+      "新位置": "99_归档/PDF生成与校对/page-10.png",
+      "整理前SHA256": "4aa36e7d16eb71327a0b3afaeb0cfc6203a31eaf3621efd25bffad8b7f821f89"
+    },
+    {
+      "原位置": "tmp/pdfs/page-04.png",
+      "新位置": "99_归档/PDF生成与校对/page-04.png",
+      "整理前SHA256": "e0a3f075ecee6c457436611c6c0713ed58816d76b2bda508a15f0b69e063e222"
+    },
+    {
+      "原位置": "tmp/pdfs/final-32.png",
+      "新位置": "99_归档/PDF生成与校对/final-32.png",
+      "整理前SHA256": "81a6629424f0bb534e6cd07ec5adba8433187d6a4d779962e8ace0d9d99d0787"
+    },
+    {
+      "原位置": "tmp/pdfs/final-26.png",
+      "新位置": "99_归档/PDF生成与校对/final-26.png",
+      "整理前SHA256": "705e2b591a2a3265e0c79100ad3bfcaad991e55b8cddfc585d8c3fa5fdae3acc"
+    },
+    {
+      "原位置": "tmp/pdfs/final-27.png",
+      "新位置": "99_归档/PDF生成与校对/final-27.png",
+      "整理前SHA256": "cb8dc9abcb68b82f4fa5f776eb88ba360a3eb504c48d7f7e4774764b274449c5"
+    },
+    {
+      "原位置": "tmp/pdfs/final-33.png",
+      "新位置": "99_归档/PDF生成与校对/final-33.png",
+      "整理前SHA256": "58da643d8ce8d1af89c2c9fc9d4820df1783fb88dfb08b0859c566f4f0497670"
+    },
+    {
+      "原位置": "tmp/pdfs/page-05.png",
+      "新位置": "99_归档/PDF生成与校对/page-05.png",
+      "整理前SHA256": "1e8af44050e7b75f193aad5f267d85d937a31d49d056c6536ac15a6f8e9dd446"
+    },
+    {
+      "原位置": "tmp/pdfs/page-11.png",
+      "新位置": "99_归档/PDF生成与校对/page-11.png",
+      "整理前SHA256": "6dd0d447dcf95eafc1a0096c5cc731817020f19aae725b390acad69008be5f12"
+    },
+    {
+      "原位置": "tmp/pdfs/contact-3.png",
+      "新位置": "99_归档/PDF生成与校对/contact-3.png",
+      "整理前SHA256": "2d847f648409a3533f084f3e7a523a75b014f46e6c7d0ebd2952dd3052fd5841"
+    },
+    {
+      "原位置": "tmp/pdfs/contact-2.png",
+      "新位置": "99_归档/PDF生成与校对/contact-2.png",
+      "整理前SHA256": "60925ed2c38fd9b74cbde46acd46702df869f6edad80701aceb1b1c00078364a"
+    },
+    {
+      "原位置": "tmp/pdfs/body.pdf",
+      "新位置": "99_归档/PDF生成与校对/body.pdf",
+      "整理前SHA256": "465dbb996dafb33e6b9bf00937171612d1bfe62580c8496e1fb01dc1eebecb7d"
+    },
+    {
+      "原位置": "tmp/pdfs/contact-1.png",
+      "新位置": "99_归档/PDF生成与校对/contact-1.png",
+      "整理前SHA256": "077025d02ddceb3c09e88f8602d0ccbb1cc013b239b52bc3407ee9588e643dd5"
+    },
+    {
+      "原位置": "tmp/pdfs/contact-5.png",
+      "新位置": "99_归档/PDF生成与校对/contact-5.png",
+      "整理前SHA256": "1d96dbb17bdcfb0290507d5169a7cb382c8e843d7e73f2c22a899cbf92fe1746"
+    },
+    {
+      "原位置": "tmp/pdfs/contact-4.png",
+      "新位置": "99_归档/PDF生成与校对/contact-4.png",
+      "整理前SHA256": "138e3527b08b70d639308ef4827bc27d8402cd7838698f4a2a07c1b63d699e87"
+    },
+    {
+      "原位置": "tmp/pdfs/extracted.txt",
+      "新位置": "99_归档/PDF生成与校对/extracted.txt",
+      "整理前SHA256": "045280e5e376c2fd8b381aa5f9ca553868df51787bf03f467fb14601b435d939"
+    },
+    {
+      "原位置": "tmp/pdfs/charts.pdf",
+      "新位置": "99_归档/PDF生成与校对/charts.pdf",
+      "整理前SHA256": "13503ae32bd9ec06ab45df364b2b174003abb4f43ebb4abce2278d5c68b9be35"
+    },
+    {
+      "原位置": "tmp/pdfs/review-1.png",
+      "新位置": "99_归档/PDF生成与校对/review-1.png",
+      "整理前SHA256": "3d745b6f48c344637f8b59137fd52e23559af94ad3ea75e727dd6c442501e9b8"
+    },
+    {
+      "原位置": "tmp/pdfs/export_v7.py",
+      "新位置": "99_归档/PDF生成与校对/export_v7.py",
+      "整理前SHA256": "1e30a7045caa84903b936b4e5705c58f945575c2b11744d3e930e259825cfa77"
+    },
+    {
+      "原位置": "tmp/pdfs/review-2.png",
+      "新位置": "99_归档/PDF生成与校对/review-2.png",
+      "整理前SHA256": "ddd4aad0c880ecb72c966df3a6fe7440438355930cdb1b16d0af8b67cd277d12"
+    },
+    {
+      "原位置": "tmp/pdfs/review-3.png",
+      "新位置": "99_归档/PDF生成与校对/review-3.png",
+      "整理前SHA256": "746426c16deeffea04a09f26dc684145c4040886b8b0ce0d5cc65dae5a685704"
+    },
+    {
+      "原位置": "tmp/pdfs/review-4.png",
+      "新位置": "99_归档/PDF生成与校对/review-4.png",
+      "整理前SHA256": "b6b9504292acdbcbe92b203d3b924d39473f16d9ddc3e6f6c6a37dbfb4fa4a0a"
+    },
+    {
+      "原位置": "tmp/pdfs/build_pdf.py",
+      "新位置": "99_归档/PDF生成与校对/build_pdf.py",
+      "整理前SHA256": "1c64950527af1b9398b5a523df284c0ec3e59ce457880b37f12da218f9d65986"
+    },
+    {
+      "原位置": "tmp/pdfs/review-5.png",
+      "新位置": "99_归档/PDF生成与校对/review-5.png",
+      "整理前SHA256": "fdd25fba670031ebb665e9bf91f8d419da5e11ce88e4a6c5cb3dc239935b2df5"
+    },
+    {
+      "原位置": "tmp/pdfs/page-08.png",
+      "新位置": "99_归档/PDF生成与校对/page-08.png",
+      "整理前SHA256": "aa6085437bc2bf2a725c2ebe80058d466f5d7d5219a8f41a5ccd28cf90c5c518"
+    },
+    {
+      "原位置": "tmp/pdfs/page-34.png",
+      "新位置": "99_归档/PDF生成与校对/page-34.png",
+      "整理前SHA256": "44c9066ecf932dfddae7de5ceb38af16d040832336994390438bd8d0d5ba5198"
+    },
+    {
+      "原位置": "tmp/pdfs/page-20.png",
+      "新位置": "99_归档/PDF生成与校对/page-20.png",
+      "整理前SHA256": "7a90abc826d71c1eebecca4fdcd80fcc6166c76090ff82fe87cedfd5003af601"
+    },
+    {
+      "原位置": "tmp/pdfs/final-16.png",
+      "新位置": "99_归档/PDF生成与校对/final-16.png",
+      "整理前SHA256": "6f344ed3ccfd1b89efa191b766ec6883aeeb71c789b61da1145e9bdea5e3a6ad"
+    },
+    {
+      "原位置": "tmp/pdfs/final-02.png",
+      "新位置": "99_归档/PDF生成与校对/final-02.png",
+      "整理前SHA256": "c9e5f773ad29fcb879a21dda47cef4df92841ed4c3379e39f2fbe10ed8de67aa"
+    },
+    {
+      "原位置": "tmp/pdfs/final-03.png",
+      "新位置": "99_归档/PDF生成与校对/final-03.png",
+      "整理前SHA256": "ea1844b91aa23ede9808dd23f2995ceab82650168771587534a48cc4095df9df"
+    },
+    {
+      "原位置": "tmp/pdfs/final-17.png",
+      "新位置": "99_归档/PDF生成与校对/final-17.png",
+      "整理前SHA256": "0075d8ab429db97cbe5e728b5c5fe06c3f184e91260a82b7564504ae9921e750"
+    },
+    {
+      "原位置": "tmp/pdfs/page-21.png",
+      "新位置": "99_归档/PDF生成与校对/page-21.png",
+      "整理前SHA256": "bc1e602fe09966ff41c88059f1fc7f0fce67e41a5fa9f7b7573c2bfb23e0c5e0"
+    },
+    {
+      "原位置": "tmp/pdfs/page-35.png",
+      "新位置": "99_归档/PDF生成与校对/page-35.png",
+      "整理前SHA256": "eb241bcdc296baa9dcad50fbde19770ad3f1da7695ce424fe3e9b09e5df51160"
+    },
+    {
+      "原位置": "tmp/pdfs/page-09.png",
+      "新位置": "99_归档/PDF生成与校对/page-09.png",
+      "整理前SHA256": "e5432d75049fc2a022e850cbe5231384a589bbe1328f6168d768c663e0ae32f0"
+    },
+    {
+      "原位置": "tmp/pdfs/page-23.png",
+      "新位置": "99_归档/PDF生成与校对/page-23.png",
+      "整理前SHA256": "eeb3a2eb8deba3a6afeb520998c426de3fd86a732ca56894cbf653cd071996f2"
+    },
+    {
+      "原位置": "tmp/pdfs/page-37.png",
+      "新位置": "99_归档/PDF生成与校对/page-37.png",
+      "整理前SHA256": "3685b588d870d9094e0803e3146de6d3717cfdebb7e1113c96cd7164cd613a30"
+    },
+    {
+      "原位置": "tmp/pdfs/final-01.png",
+      "新位置": "99_归档/PDF生成与校对/final-01.png",
+      "整理前SHA256": "74448dc82a27ae634942fe85afd25ef0dd8b3270740eb2ba4de8bdb4fc2bfe00"
+    },
+    {
+      "原位置": "tmp/pdfs/final-15.png",
+      "新位置": "99_归档/PDF生成与校对/final-15.png",
+      "整理前SHA256": "bb18180e68604d91f7458c036b58a3664e20ab60b7ff9d940adf3a848b4c7d45"
+    },
+    {
+      "原位置": "tmp/pdfs/final-29.png",
+      "新位置": "99_归档/PDF生成与校对/final-29.png",
+      "整理前SHA256": "7629100ef3a9bdc9a31fa0c5935e231db76635a065bc028d6b280b92a47ebff9"
+    },
+    {
+      "原位置": "tmp/pdfs/final-28.png",
+      "新位置": "99_归档/PDF生成与校对/final-28.png",
+      "整理前SHA256": "6b4da3ad109ad9ddc2542bf7dd3429a5edfcfb482a180d61f8a771d14e58b8ce"
+    },
+    {
+      "原位置": "tmp/pdfs/final-14.png",
+      "新位置": "99_归档/PDF生成与校对/final-14.png",
+      "整理前SHA256": "ec5d225918dc41f33f6511925aeb5652756fe008acf1c2033aec9c24ef9438c9"
+    },
+    {
+      "原位置": "tmp/pdfs/page-36.png",
+      "新位置": "99_归档/PDF生成与校对/page-36.png",
+      "整理前SHA256": "e18f35c9f969c008fb5083864ec826aca161fba6cff58e702f47299b24f9fe18"
+    },
+    {
+      "原位置": "tmp/pdfs/page-22.png",
+      "新位置": "99_归档/PDF生成与校对/page-22.png",
+      "整理前SHA256": "b59afe14abd0c3b94df8c5e0542dbf8e78a60471167314c0f8e2dc68a553437f"
+    },
+    {
+      "原位置": "tmp/pdfs/page-26.png",
+      "新位置": "99_归档/PDF生成与校对/page-26.png",
+      "整理前SHA256": "13a4dedba653690ed0fa7a5423cfe9b16e596f86d2b878feb25163d47338d385"
+    },
+    {
+      "原位置": "tmp/pdfs/page-32.png",
+      "新位置": "99_归档/PDF生成与校对/page-32.png",
+      "整理前SHA256": "37ef429d1cafaf56898e8a38532622758733fe12791cc30b5233366135a09cde"
+    },
+    {
+      "原位置": "tmp/pdfs/final-38.png",
+      "新位置": "99_归档/PDF生成与校对/final-38.png",
+      "整理前SHA256": "b7e1e09ba67776111a85af6e005aed237cfce9eba14e28523f44783880199ecf"
+    },
+    {
+      "原位置": "tmp/pdfs/final-04.png",
+      "新位置": "99_归档/PDF生成与校对/final-04.png",
+      "整理前SHA256": "7a4ae6ac06466323668920590165e1fcd379e40be3ddc7a3812b0ce4add63288"
+    },
+    {
+      "原位置": "tmp/pdfs/final-10.png",
+      "新位置": "99_归档/PDF生成与校对/final-10.png",
+      "整理前SHA256": "1df9be96d5bb318690af5d5b2a78bb537dc0c64801d716296b018c5a7af3ddc0"
+    },
+    {
+      "原位置": "tmp/pdfs/final-11.png",
+      "新位置": "99_归档/PDF生成与校对/final-11.png",
+      "整理前SHA256": "d72742698014da6631c28e85ac6a43d60bf7ba57f171be2f13995e949e74a5f1"
+    },
+    {
+      "原位置": "tmp/pdfs/final-05.png",
+      "新位置": "99_归档/PDF生成与校对/final-05.png",
+      "整理前SHA256": "c59fefd020a5cb4ff36f8ee71accd5c03ac9b22f2193b9d59d76c5af14d648f4"
+    },
+    {
+      "原位置": "tmp/pdfs/page-33.png",
+      "新位置": "99_归档/PDF生成与校对/page-33.png",
+      "整理前SHA256": "6886af582029519469f6d4e36922ae613f8c05defcdacc90f6b8bbe5e210650e"
+    },
+    {
+      "原位置": "tmp/pdfs/page-27.png",
+      "新位置": "99_归档/PDF生成与校对/page-27.png",
+      "整理前SHA256": "a808f7b8853db5d919d7fc8045696220560466c79ca2bcbef6f374698179eba4"
+    },
+    {
+      "原位置": "tmp/pdfs/page-31.png",
+      "新位置": "99_归档/PDF生成与校对/page-31.png",
+      "整理前SHA256": "8aa7b29873227c63623a01a178b2cf4e044c04d7b9e5b3cd08490a8346089c10"
+    },
+    {
+      "原位置": "tmp/pdfs/page-25.png",
+      "新位置": "99_归档/PDF生成与校对/page-25.png",
+      "整理前SHA256": "d327d886cacd36830b528ad9a1b12a8f2656cd4fa7063bb3c9d2d5de3dc16db4"
+    },
+    {
+      "原位置": "tmp/pdfs/page-19.png",
+      "新位置": "99_归档/PDF生成与校对/page-19.png",
+      "整理前SHA256": "f4a923f3dab14de35e82b143669cc1afb38c6466b36ced81c62dae1053639be3"
+    },
+    {
+      "原位置": "tmp/pdfs/final-13.png",
+      "新位置": "99_归档/PDF生成与校对/final-13.png",
+      "整理前SHA256": "14e1c775bdf71a3019a1ae985bb79d9bdb9490b14e0726641fc4abad2bbd5358"
+    },
+    {
+      "原位置": "tmp/pdfs/final-07.png",
+      "新位置": "99_归档/PDF生成与校对/final-07.png",
+      "整理前SHA256": "6bee7ba7335eef66f64cd3a420cda697d64460557718be124507e30f871a0d9a"
+    },
+    {
+      "原位置": "tmp/pdfs/final-06.png",
+      "新位置": "99_归档/PDF生成与校对/final-06.png",
+      "整理前SHA256": "365bda5b88312a8f07162e513b08a6a303976b737b5cf4b0433cd80e61e2db87"
+    },
+    {
+      "原位置": "tmp/pdfs/final-12.png",
+      "新位置": "99_归档/PDF生成与校对/final-12.png",
+      "整理前SHA256": "49d04cbc6f7c4e4eb19d11c487a778a06f1945b4a0b687e5f4ec3e72ce558086"
+    },
+    {
+      "原位置": "tmp/pdfs/page-18.png",
+      "新位置": "99_归档/PDF生成与校对/page-18.png",
+      "整理前SHA256": "8f5abe1d17fc23df026142935c33da5426a83b19400bd0648ac9ad83d713819c"
+    },
+    {
+      "原位置": "tmp/pdfs/page-24.png",
+      "新位置": "99_归档/PDF生成与校对/page-24.png",
+      "整理前SHA256": "4a8c36b41c83320fd0379b7c351b870b1b6574215c08a182bf2eeb26ebcacf13"
+    },
+    {
+      "原位置": "tmp/pdfs/page-30.png",
+      "新位置": "99_归档/PDF生成与校对/page-30.png",
+      "整理前SHA256": "9411ee818ef56a81601f277edaa275b1d60add7e44c9a2f91a1a9ab512732fd7"
+    },
+    {
+      "原位置": "素材盘点/素材与灰盒需求对照.md",
+      "新位置": "01_文档/素材说明/素材与灰盒需求对照.md",
+      "整理前SHA256": "564303159133cb88ff2a2b989ec60205203503d91c319e575c9b8cdcdc0ead53"
+    },
+    {
+      "原位置": "素材盘点/缩略图/场景.jpg",
+      "新位置": "03_美术素材/缩略图/场景.jpg",
+      "整理前SHA256": "84700ad9a6347352992200977df9160a3f35fda31ddf18ead0fe6a6f9fb01ff4"
+    },
+    {
+      "原位置": "素材盘点/缩略图/听证.jpg",
+      "新位置": "03_美术素材/缩略图/听证.jpg",
+      "整理前SHA256": "525478afb0987a66f795da1568e2a729be2b9a52b73b604908fbd33228c4c031"
+    },
+    {
+      "原位置": "素材盘点/缩略图/人物.jpg",
+      "新位置": "03_美术素材/缩略图/人物.jpg",
+      "整理前SHA256": "6c88fee29913de123c77ce144a259eafa9577a3fd6b07cd1a089b84e4df3f776"
+    },
+    {
+      "原位置": "素材盘点/素材/王权/01.png",
+      "新位置": "03_美术素材/素材/王权/01.png",
+      "整理前SHA256": "81c490e09e9a7b62fe35c95c5bbab21ad8bd24252ea447cfb0aefab829ebe449"
+    },
+    {
+      "原位置": "素材盘点/素材/王权/数值图标.png",
+      "新位置": "03_美术素材/素材/王权/数值图标.png",
+      "整理前SHA256": "8e8a318488345ca897cc7adf2a86ab853ceb13ba410b1ac3c979054945989485"
+    },
+    {
+      "原位置": "素材盘点/素材/王权/03.png",
+      "新位置": "03_美术素材/素材/王权/03.png",
+      "整理前SHA256": "a2001181c7e5c14e901d6c7837adfca2addb88fa50eb9bb66f6a991240240ab0"
+    },
+    {
+      "原位置": "素材盘点/素材/王权/02.png",
+      "新位置": "03_美术素材/素材/王权/02.png",
+      "整理前SHA256": "cd110551821f269b888ad8c1cbba00f25692562da7aac2292ec8371721055ebf"
+    },
+    {
+      "原位置": "素材盘点/素材/王权/06.png",
+      "新位置": "03_美术素材/素材/王权/06.png",
+      "整理前SHA256": "4b349f41f92641c7fded3d857c6acbf71edb5309183a028c317ff57c6c9517c1"
+    },
+    {
+      "原位置": "素材盘点/素材/王权/05.png",
+      "新位置": "03_美术素材/素材/王权/05.png",
+      "整理前SHA256": "ad52076e6f145a53f06cae089ec37696de3eb65e2cc93d07e22436d27beca1e0"
+    },
+    {
+      "原位置": "素材盘点/素材/王权/04.png",
+      "新位置": "03_美术素材/素材/王权/04.png",
+      "整理前SHA256": "a07f6e1af541da38c2438dbbb2ad0ab9371ba1acfd0a88777797309db6e2cac4"
+    },
+    {
+      "原位置": "素材盘点/素材/人物/SUPPORTER.png",
+      "新位置": "03_美术素材/素材/人物/SUPPORTER.png",
+      "整理前SHA256": "f2cf00cd19c70a7eca68ce3e5150607c19eec075cb4aa89f311c9ad2cfd2f49c"
+    },
+    {
+      "原位置": "素材盘点/素材/人物/RESIDENT.png",
+      "新位置": "03_美术素材/素材/人物/RESIDENT.png",
+      "整理前SHA256": "48fc2d3bff4bb5dd403e9656662182bf4f57458136f89ee2e5c2af911f8fa6c4"
+    },
+    {
+      "原位置": "素材盘点/素材/人物/ENV.png",
+      "新位置": "03_美术素材/素材/人物/ENV.png",
+      "整理前SHA256": "e9eabd41178980e272e62239fbfdf59265cb3a36a2676115fb5eff2510b3fc2d"
+    },
+    {
+      "原位置": "素材盘点/素材/人物/COUNTY.png",
+      "新位置": "03_美术素材/素材/人物/COUNTY.png",
+      "整理前SHA256": "830b17a1b32876d0e4e49b7198aa4fd1809bb9d4398012c40845741182968cfa"
+    },
+    {
+      "原位置": "素材盘点/素材/人物/WATER.png",
+      "新位置": "03_美术素材/素材/人物/WATER.png",
+      "整理前SHA256": "c6cab5c00794358aef09097e5a3e3bde2e45188eda510493104b1f9bbffed3df"
+    },
+    {
+      "原位置": "素材盘点/素材/人物/HQ.png",
+      "新位置": "03_美术素材/素材/人物/HQ.png",
+      "整理前SHA256": "4b3c7dd652d3eb0687e93fa64a452b1b70bd09356ecf0ca3782a16435c33c4e5"
+    },
+    {
+      "原位置": "素材盘点/素材/人物/LIAISON.png",
+      "新位置": "03_美术素材/素材/人物/LIAISON.png",
+      "整理前SHA256": "fb4a4c7daba6b80ff71b3ea91a8f896340143f46f95fe6a03ede320c92564be2"
+    },
+    {
+      "原位置": "素材盘点/素材/人物/ENGINEER.png",
+      "新位置": "03_美术素材/素材/人物/ENGINEER.png",
+      "整理前SHA256": "130758ca83f4a167de34d83b3eaa0ad66aa3e96a189899936157953a4ffa2335"
+    },
+    {
+      "原位置": "素材盘点/素材/人物/REPORTER.png",
+      "新位置": "03_美术素材/素材/人物/REPORTER.png",
+      "整理前SHA256": "e85a516afb65cfd3e910fc38332cf0861741be5a6d70556106de0ceb362c1208"
+    },
+    {
+      "原位置": "素材盘点/素材/场景/导入 公司背景.png",
+      "新位置": "03_美术素材/素材/场景/导入 公司背景.png",
+      "整理前SHA256": "13e06730a8633a78ac3fdb58b376d699c922985e28f3801327085ac91bb9fb0b"
+    },
+    {
+      "原位置": "素材盘点/素材/场景/地图导入.png",
+      "新位置": "03_美术素材/素材/场景/地图导入.png",
+      "整理前SHA256": "127ec19509c43af17eb0b7554487a68ea2e8969855d14b3b0c47590bde1ea6e0"
+    },
+    {
+      "原位置": "素材盘点/素材/场景/结局D.png",
+      "新位置": "03_美术素材/素材/场景/结局D.png",
+      "整理前SHA256": "42dc143c479aeb92a3ee08b25157820cfdb3f6a62d55184c10e74b64cf5e55b4"
+    },
+    {
+      "原位置": "素材盘点/素材/场景/社区活动中心抗议人群.png",
+      "新位置": "03_美术素材/素材/场景/社区活动中心抗议人群.png",
+      "整理前SHA256": "d4cd0dc0c68e59b027981680a28b122e1356d39b014b456c1206e97e6d64014e"
+    },
+    {
+      "原位置": "素材盘点/素材/场景/结局A.png",
+      "新位置": "03_美术素材/素材/场景/结局A.png",
+      "整理前SHA256": "a289804361ac60814fae337f03dfac8feaad784a94852f4e920951f356100f3f"
+    },
+    {
+      "原位置": "素材盘点/素材/场景/结局C.png",
+      "新位置": "03_美术素材/素材/场景/结局C.png",
+      "整理前SHA256": "87c951b6b6b0d7346b353c77f0c36597886f56c92d7fafc3d8c1465211c93950"
+    },
+    {
+      "原位置": "素材盘点/素材/场景/市政会议厅.png",
+      "新位置": "03_美术素材/素材/场景/市政会议厅.png",
+      "整理前SHA256": "c923d37e84df7629a21e933b6f0c9717de603afa1a527ca73deac4639eada450"
+    },
+    {
+      "原位置": "素材盘点/素材/场景/结局B.png",
+      "新位置": "03_美术素材/素材/场景/结局B.png",
+      "整理前SHA256": "e1ac1c38eb4ef095a6fabcc4f23c33051687ca6b0e8d70d22ad5317243ce5edc"
+    },
+    {
+      "原位置": "素材盘点/素材/场景/酒店房间.png",
+      "新位置": "03_美术素材/素材/场景/酒店房间.png",
+      "整理前SHA256": "48f344ecf72e0e975006620605e94e324b4ac3031c027a38b65318bf5ec52f76"
+    },
+    {
+      "原位置": "素材盘点/素材/场景/县政府门口.png",
+      "新位置": "03_美术素材/素材/场景/县政府门口.png",
+      "整理前SHA256": "8011331f487f70a0873761a92a6013e9d3f017b28eeb531be864d0228e061e90"
+    },
+    {
+      "原位置": "素材盘点/素材/场景/飞机客舱.png",
+      "新位置": "03_美术素材/素材/场景/飞机客舱.png",
+      "整理前SHA256": "a8c21740b2e2404a746248c2f5ab71fc030babca106e75cb1f27ece77b01d57d"
+    },
+    {
+      "原位置": "素材盘点/素材/场景/社区活动中心.png",
+      "新位置": "03_美术素材/素材/场景/社区活动中心.png",
+      "整理前SHA256": "1bd4774709cf86f7e4a6ad82f1776ba5fd79cde145482c2bafad37ecdcb13d11"
+    },
+    {
+      "原位置": "素材盘点/素材/场景/新闻报道导入.png",
+      "新位置": "03_美术素材/素材/场景/新闻报道导入.png",
+      "整理前SHA256": "a37ef6438c9c4e2561a2a948fe55a412404618bf58868bba43b274c1bf681a7c"
+    },
+    {
+      "原位置": "素材盘点/素材/场景/县经济发展部门会议室.png",
+      "新位置": "03_美术素材/素材/场景/县经济发展部门会议室.png",
+      "整理前SHA256": "14a195145103c71609819dd83e52f0be4aab149207f0296633fc10b159bde2f4"
+    },
+    {
+      "原位置": "素材盘点/素材/场景/一条新闻.png",
+      "新位置": "03_美术素材/素材/场景/一条新闻.png",
+      "整理前SHA256": "221bfda87899374627429ec61bddc521edcfc907a71ebbffe66d39c623b1bf25"
+    },
+    {
+      "原位置": "素材盘点/素材/场景/ 候选地现场.png",
+      "新位置": "03_美术素材/素材/场景/ 候选地现场.png",
+      "整理前SHA256": "c8fdc3e8a185940ef8475fe858cd820fdce7a1a13838e80cd39dd47da53580c7"
+    },
+    {
+      "原位置": "素材盘点/素材/场景/前往会面地点的车内.png",
+      "新位置": "03_美术素材/素材/场景/前往会面地点的车内.png",
+      "整理前SHA256": "297e15c1f61116a35f25c8571ad0783b2f694c0e2d9c350b4418a8b00135645a"
+    },
+    {
+      "原位置": "素材盘点/素材/场景/供水基础设施地图.png",
+      "新位置": "03_美术素材/素材/场景/供水基础设施地图.png",
+      "整理前SHA256": "87e93456fd35608b3096f57d7c064bf9612db7baefa533617943015a311556ea"
+    },
+    {
+      "原位置": "素材盘点/素材/场景/水务部门会议室.png",
+      "新位置": "03_美术素材/素材/场景/水务部门会议室.png",
+      "整理前SHA256": "535879f07649291e6c8a58042f7d0e387b2097e262351fbc17b09a0909a65a3e"
+    },
+    {
+      "原位置": "素材盘点/素材/场景/离开图森.png",
+      "新位置": "03_美术素材/素材/场景/离开图森.png",
+      "整理前SHA256": "2c76b7c9141c92e5861ad246f17c83fccfeb6dc74e5765b261bebdb8b3d89cfe"
+    },
+    {
+      "原位置": "素材盘点/素材/场景/社区活动中心单独角色交谈背景.png",
+      "新位置": "03_美术素材/素材/场景/社区活动中心单独角色交谈背景.png",
+      "整理前SHA256": "b49f8648f0c39db43f05399d91394ed64d28a2c00403cc01cbeb920f87f26e3d"
+    }
+  ],
+  "路径更新文件": [
+    "01_文档/素材说明/素材与灰盒需求对照.md",
+    "01_文档/剧本/单章/第4章_公共利益_视觉小说剧本V0.1.md",
+    "99_归档/PDF生成与校对/build_pdf.py",
+    "99_归档/PDF生成与校对/export_v7.py"
+  ],
+  "验证结果": {
+    "原文件保留": 402,
+    "本地文档链接": 60,
+    "游戏测试通过": 27,
+    "流程编辑器检查通过": 15,
+    "TypeScript检查": "通过",
+    "实际启动及33项静态资源": "通过"
+  },
+  "补充归档": "移动工程后旧 Vite 预览进程生成的缓存已移入 99_归档/旧预览缓存，旧预览进程已停止。"
+}
